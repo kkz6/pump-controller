@@ -1,0 +1,69 @@
+{
+  "schematic_nets_checked": 17,
+  "pad_mismatches": {},
+  "via_count": 0,
+  "layer": "F.Cu",
+  "lengths_mm": {
+    "USB_DM_MCU": 2.2188708498984684,
+    "USB_DP_MCU": 2.218870849898466,
+    "USB_PROT_DP": 10.718378784786793,
+    "USB_PROT_DM": 7.928109665440989,
+    "USB_CONN_DM": 5.28759667991876,
+    "USB_CONN_DP": 5.279409088590094,
+    "USB_DP": 7.583807716974943,
+    "USB_DM": 9.88998087427696
+  },
+  "total_trace_mm": {
+    "DP": 25.800466440250293,
+    "DM": 25.32455806953518
+  },
+  "plug_path_mm": {
+    "A": {
+      "DP": 25.800466440250293,
+      "DM": 24.10955806953519,
+      "mismatch_mm": 1.6909083707151034
+    },
+    "B": {
+      "DP": 23.135075387816283,
+      "DM": 23.27943613644699,
+      "mismatch_mm": 0.14436074863070658
+    }
+  },
+  "pads": {
+    "USB_CONN_DM": [
+      "D42.4",
+      "J40.A7",
+      "J40.B7"
+    ],
+    "USB_CONN_DP": [
+      "D42.6",
+      "J40.A6",
+      "J40.B6"
+    ],
+    "USB_DM": [
+      "R27.2",
+      "U41.8"
+    ],
+    "USB_DM_MCU": [
+      "R27.1",
+      "U3.17"
+    ],
+    "USB_DP": [
+      "R28.2",
+      "U41.2"
+    ],
+    "USB_DP_MCU": [
+      "R28.1",
+      "U3.18"
+    ],
+    "USB_PROT_DM": [
+      "D42.3",
+      "U41.6"
+    ],
+    "USB_PROT_DP": [
+      "D42.1",
+      "U41.4"
+    ]
+  },
+  "note": "Centreline lengths to routed endpoints, excluding component internals. Total includes both J40 contact branches. Impedance, signal quality, ground continuity and plug clearance require further verification."
+}

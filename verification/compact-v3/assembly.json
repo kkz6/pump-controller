@@ -1,0 +1,60 @@
+{
+  "board_sha256": "bf553702303b344c4da6c0d399d3cceb961b0df3baa4404fe1504379195062ab",
+  "board_mm": [
+    80.0,
+    92.0
+  ],
+  "inventory_changes_checked": true,
+  "footprint_count": 240,
+  "pin1_marker_errors": [],
+  "marker_groups": 33,
+  "checked_cathode_bars": [
+    "D30",
+    "D31",
+    "D32",
+    "D35",
+    "D40",
+    "D41",
+    "D43",
+    "D44",
+    "D60",
+    "D61"
+  ],
+  "positive_mark": "C1",
+  "drill_centers_from_top_left_mm": {
+    "H1": [
+      12.1,
+      4.4
+    ],
+    "H2": [
+      76.4,
+      4.53
+    ],
+    "H3": [
+      76.4,
+      88.0
+    ],
+    "H4": [
+      34.47,
+      88.0
+    ]
+  },
+  "minimum_supply_track_width_mm": {
+    "MAINS_L": 0.5,
+    "MAINS_N": 0.5,
+    "L_FUSED": 0.5,
+    "L_PROTECTED": 0.5,
+    "PSU_5V_RAW": 0.5
+  },
+  "baseline_minimum_supply_track_width_mm": {
+    "MAINS_L": 0.5,
+    "MAINS_N": 0.5,
+    "L_FUSED": 0.5,
+    "L_PROTECTED": 0.5,
+    "PSU_5V_RAW": 0.5
+  },
+  "unchanged_source_files": {
+    "pump-direct.kicad_dru": "3d48773c7d6f783c929a94cd7cd5dce3f43d4c14635f0f364a3e85b2154a59fa",
+    "pump-direct.kicad_pro": "63eadb22ee43b5bd4c76f0d96e0289667979d14ac087829d6cfbd70f1fedbbc6"
+  }
+}

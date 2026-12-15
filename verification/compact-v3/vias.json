@@ -1,0 +1,116 @@
+{
+  "baseline": {
+    "board_sha256": "adb08066a8bc7982ceee277d8538a2765d2f3d4b154dd6c9f159d9917c44f436",
+    "vias": 455,
+    "review": [
+      {
+        "ref": "U11",
+        "pad": "1",
+        "net": "+3V3",
+        "same_net": true,
+        "drill_mm": 0.3,
+        "x_mm": 46.2,
+        "y_mm": 21.1,
+        "gap_mm": 0.005
+      },
+      {
+        "ref": "U11",
+        "pad": "8",
+        "net": "GND",
+        "same_net": true,
+        "drill_mm": 0.3,
+        "x_mm": 46.5,
+        "y_mm": 30.9,
+        "gap_mm": 0.0083
+      },
+      {
+        "ref": "U3",
+        "pad": "53",
+        "net": "GND",
+        "same_net": true,
+        "drill_mm": 0.3,
+        "x_mm": 61.9,
+        "y_mm": 38.5,
+        "gap_mm": 0.05
+      },
+      {
+        "ref": "C52",
+        "pad": "2",
+        "net": "M_GND",
+        "same_net": true,
+        "drill_mm": 0.3,
+        "x_mm": 28.9,
+        "y_mm": 50.8,
+        "gap_mm": 0.085
+      },
+      {
+        "ref": "Q40",
+        "pad": "1",
+        "net": "USB_PRESENT",
+        "same_net": true,
+        "drill_mm": 0.3,
+        "x_mm": 81.5,
+        "y_mm": 21.22,
+        "gap_mm": 0.09
+      },
+      {
+        "ref": "C53",
+        "pad": "1",
+        "net": "M_IAP",
+        "same_net": true,
+        "drill_mm": 0.3,
+        "x_mm": 24.9,
+        "y_mm": 57.4,
+        "gap_mm": 0.12
+      }
+    ]
+  },
+  "candidate": {
+    "board_sha256": "bf553702303b344c4da6c0d399d3cceb961b0df3baa4404fe1504379195062ab",
+    "vias": 434,
+    "review": [
+      {
+        "ref": "U11",
+        "pad": "1",
+        "net": "+3V3",
+        "same_net": true,
+        "drill_mm": 0.3,
+        "x_mm": 46.2,
+        "y_mm": 21.1,
+        "gap_mm": 0.005
+      },
+      {
+        "ref": "U11",
+        "pad": "8",
+        "net": "GND",
+        "same_net": true,
+        "drill_mm": 0.3,
+        "x_mm": 46.5,
+        "y_mm": 30.9,
+        "gap_mm": 0.0083
+      },
+      {
+        "ref": "C52",
+        "pad": "2",
+        "net": "M_GND",
+        "same_net": true,
+        "drill_mm": 0.3,
+        "x_mm": 28.9,
+        "y_mm": 50.8,
+        "gap_mm": 0.085
+      },
+      {
+        "ref": "C53",
+        "pad": "1",
+        "net": "M_IAP",
+        "same_net": true,
+        "drill_mm": 0.3,
+        "x_mm": 24.9,
+        "y_mm": 57.4,
+        "gap_mm": 0.12
+      }
+    ]
+  },
+  "introduced": [],
+  "scope": "Drill to SMT copper gaps under 0.15 mm, including same-net vias. Nominal XY geometry only."
+}

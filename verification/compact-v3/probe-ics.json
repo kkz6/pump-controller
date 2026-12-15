@@ -1,0 +1,153 @@
+{
+  "board_sha256": "bf553702303b344c4da6c0d399d3cceb961b0df3baa4404fe1504379195062ab",
+  "netlist_sha256": "31217d5539380049655f8320a20feee38aa2b21afea81d0b19fe312f32938896",
+  "bom_sha256": "8c803f74908d62cbc2597e7a302c7905581cac0050bce0fbdee8ab71100b3d1b",
+  "packages": {
+    "U20": {
+      "mpn": "TLV9004IRUCR",
+      "footprint": "CompactGuard:TI_RUC0014A_X2QFN-14_2x2mm_P0.4mm",
+      "ti_example": "4220584/A",
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "IN1-",
+          "net": "PROBE_BIAS_RAW"
+        },
+        {
+          "pin": 2,
+          "signal": "IN1+",
+          "net": "PROBE_BIAS_DIV"
+        },
+        {
+          "pin": 3,
+          "signal": "V+",
+          "net": "+3V3"
+        },
+        {
+          "pin": 4,
+          "signal": "IN2+",
+          "net": "PROBE_TX_SET"
+        },
+        {
+          "pin": 5,
+          "signal": "IN2-",
+          "net": "PROBE_TX_TANK"
+        },
+        {
+          "pin": 6,
+          "signal": "OUT2",
+          "net": "PROBE_TX_TANK"
+        },
+        {
+          "pin": 7,
+          "signal": "OUT3",
+          "net": "PROBE_MUX_BUF"
+        },
+        {
+          "pin": 8,
+          "signal": "IN3-",
+          "net": "PROBE_MUX_BUF"
+        },
+        {
+          "pin": 9,
+          "signal": "IN3+",
+          "net": "PROBE_MUX_OUT"
+        },
+        {
+          "pin": 10,
+          "signal": "V-",
+          "net": "GND"
+        },
+        {
+          "pin": 11,
+          "signal": "IN4+",
+          "net": "PROBE_TX_SET"
+        },
+        {
+          "pin": 12,
+          "signal": "IN4-",
+          "net": "PROBE_TX_INLET"
+        },
+        {
+          "pin": 13,
+          "signal": "OUT4",
+          "net": "PROBE_TX_INLET"
+        },
+        {
+          "pin": 14,
+          "signal": "OUT1",
+          "net": "PROBE_BIAS_RAW"
+        }
+      ],
+      "minimum_rectangular_pad_gap_mm": 0.2,
+      "pin_1_tip_package_mm": [
+        -1.61,
+        -0.8
+      ]
+    },
+    "U22": {
+      "mpn": "ADS1115IRUGR",
+      "footprint": "CompactGuard:TI_RUG0010A_X2QFN-10_1.5x2mm_P0.5mm",
+      "ti_example": "4231745/B",
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "ADDR",
+          "net": "GND"
+        },
+        {
+          "pin": 2,
+          "signal": "ALERT_RDY",
+          "net": "PROBE_ADC_RDY"
+        },
+        {
+          "pin": 3,
+          "signal": "GND",
+          "net": "GND"
+        },
+        {
+          "pin": 4,
+          "signal": "AIN0",
+          "net": "PROBE_ADC_SIGNAL"
+        },
+        {
+          "pin": 5,
+          "signal": "AIN1",
+          "net": "PROBE_ADC_BIAS"
+        },
+        {
+          "pin": 6,
+          "signal": "AIN2",
+          "net": "PROBE_ADC_TX"
+        },
+        {
+          "pin": 7,
+          "signal": "AIN3",
+          "net": "PROBE_ADC_BIAS2"
+        },
+        {
+          "pin": 8,
+          "signal": "VDD",
+          "net": "+3V3"
+        },
+        {
+          "pin": 9,
+          "signal": "SDA",
+          "net": "I2C_SDA"
+        },
+        {
+          "pin": 10,
+          "signal": "SCL",
+          "net": "I2C_SCL"
+        }
+      ],
+      "minimum_rectangular_pad_gap_mm": 0.25,
+      "pin_1_tip_package_mm": [
+        -1.36,
+        -0.75
+      ]
+    }
+  },
+  "errors": [],
+  "verified": true
+}

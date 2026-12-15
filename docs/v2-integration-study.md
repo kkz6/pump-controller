@@ -2,7 +2,7 @@
 
 15 December 2026 · [Signed V2.2 board](../hardware/v2/compact-main/pump-direct.kicad_pcb) · [Measured boxes and trial coordinates](../verification/compact-v2/integration/measurements.json)
 
-**Try an integrated probe converter if reducing part count matters most. For another small, low-cost build, start with the smaller I/O expander and keep the current probe electronics until the new ADC can be sourced and tested.** The two approaches buy similar room near the panel connector. The signed 84 × 92 mm circuit remains unchanged. No smaller board has passed routing.
+**Try an integrated probe converter if reducing part count matters most. For another small, low-cost build, start with the smaller I/O expander and keep the current probe electronics until the new ADC can be sourced and tested.** The two approaches buy similar room near the panel connector. The signed 84 × 92 mm circuit remains unchanged. The subsequent [80 × 92 mm V3.0 prototype](../hardware/v3/README.md) combines the smaller U20, U22 and U33 packages with the dual Schmitt buffer and retains U21.
 
 ## What takes up room
 

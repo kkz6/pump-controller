@@ -1,0 +1,332 @@
+{
+  "verified": true,
+  "mode": "v3",
+  "scope": "All KiCad XML pins including named no-connects. Hardware functionality and timing are separate tests.",
+  "baseline": {
+    "sha256": "b4d14dbf5258e801bd4c1431555e6f723b3592ba2cc00f5e8b074efda74c1c7f",
+    "xml_component_entries": 245,
+    "nets": 190,
+    "pins": 747,
+    "nc_pins": 36
+  },
+  "candidate": {
+    "sha256": "31217d5539380049655f8320a20feee38aa2b21afea81d0b19fe312f32938896",
+    "xml_component_entries": 243,
+    "nets": 188,
+    "pins": 742,
+    "nc_pins": 34
+  },
+  "expected_candidate_pins": 742,
+  "mapped_pins": {
+    "U20.4": {
+      "destination": "U20.3",
+      "expected_net": "+3V3",
+      "actual_net": "+3V3"
+    },
+    "U22.8": {
+      "destination": "U22.8",
+      "expected_net": "+3V3",
+      "actual_net": "+3V3"
+    },
+    "U33.9": {
+      "destination": "U33.5",
+      "expected_net": "+3V3",
+      "actual_net": "+3V3"
+    },
+    "U35.5": {
+      "destination": "U36.5",
+      "expected_net": "+3V3",
+      "actual_net": "+3V3"
+    },
+    "U36.5": {
+      "destination": "U36.5",
+      "expected_net": "+3V3",
+      "actual_net": "+3V3"
+    },
+    "U36.4": {
+      "destination": "U36.4",
+      "expected_net": "ARM_CLEAR_N",
+      "actual_net": "ARM_CLEAR_N"
+    },
+    "U33.5": {
+      "destination": "U33.1",
+      "expected_net": "AUTO_SENSE",
+      "actual_net": "AUTO_SENSE"
+    },
+    "U20.11": {
+      "destination": "U20.10",
+      "expected_net": "GND",
+      "actual_net": "GND"
+    },
+    "U22.1": {
+      "destination": "U22.1",
+      "expected_net": "GND",
+      "actual_net": "GND"
+    },
+    "U22.3": {
+      "destination": "U22.3",
+      "expected_net": "GND",
+      "actual_net": "GND"
+    },
+    "U33.10": {
+      "destination": "U33.6",
+      "expected_net": "GND",
+      "actual_net": "GND"
+    },
+    "U33.15": {
+      "destination": "U33.11",
+      "expected_net": "GND",
+      "actual_net": "GND"
+    },
+    "U33.16": {
+      "destination": "U33.12",
+      "expected_net": "GND",
+      "actual_net": "GND"
+    },
+    "U33.17": {
+      "destination": "U33.13",
+      "expected_net": "GND",
+      "actual_net": "GND"
+    },
+    "U35.3": {
+      "destination": "U36.2",
+      "expected_net": "GND",
+      "actual_net": "GND"
+    },
+    "U36.3": {
+      "destination": "U36.2",
+      "expected_net": "GND",
+      "actual_net": "GND"
+    },
+    "U35.2": {
+      "destination": "U36.1",
+      "expected_net": "HH_SENSE",
+      "actual_net": "HH_SENSE"
+    },
+    "U22.10": {
+      "destination": "U22.10",
+      "expected_net": "I2C_SCL",
+      "actual_net": "I2C_SCL"
+    },
+    "U33.12": {
+      "destination": "U33.8",
+      "expected_net": "I2C_SCL",
+      "actual_net": "I2C_SCL"
+    },
+    "U22.9": {
+      "destination": "U22.9",
+      "expected_net": "I2C_SDA",
+      "actual_net": "I2C_SDA"
+    },
+    "U33.13": {
+      "destination": "U33.9",
+      "expected_net": "I2C_SDA",
+      "actual_net": "I2C_SDA"
+    },
+    "U33.6": {
+      "destination": "U33.2",
+      "expected_net": "INTERLOCK_OK",
+      "actual_net": "INTERLOCK_OK"
+    },
+    "U35.4": {
+      "destination": "U36.6",
+      "expected_net": "INTERLOCK_OK",
+      "actual_net": "INTERLOCK_OK"
+    },
+    "U33.4": {
+      "destination": "U33.28",
+      "expected_net": "MAN_SENSE",
+      "actual_net": "MAN_SENSE"
+    },
+    "U33.18": {
+      "destination": "U33.14",
+      "expected_net": "MCU_EN",
+      "actual_net": "MCU_EN"
+    },
+    "U22.5": {
+      "destination": "U22.5",
+      "expected_net": "PROBE_ADC_BIAS",
+      "actual_net": "PROBE_ADC_BIAS"
+    },
+    "U22.7": {
+      "destination": "U22.7",
+      "expected_net": "PROBE_ADC_BIAS2",
+      "actual_net": "PROBE_ADC_BIAS2"
+    },
+    "U22.2": {
+      "destination": "U22.2",
+      "expected_net": "PROBE_ADC_RDY",
+      "actual_net": "PROBE_ADC_RDY"
+    },
+    "U22.4": {
+      "destination": "U22.4",
+      "expected_net": "PROBE_ADC_SIGNAL",
+      "actual_net": "PROBE_ADC_SIGNAL"
+    },
+    "U22.6": {
+      "destination": "U22.6",
+      "expected_net": "PROBE_ADC_TX",
+      "actual_net": "PROBE_ADC_TX"
+    },
+    "U20.3": {
+      "destination": "U20.2",
+      "expected_net": "PROBE_BIAS_DIV",
+      "actual_net": "PROBE_BIAS_DIV"
+    },
+    "U20.1": {
+      "destination": "U20.14",
+      "expected_net": "PROBE_BIAS_RAW",
+      "actual_net": "PROBE_BIAS_RAW"
+    },
+    "U20.2": {
+      "destination": "U20.1",
+      "expected_net": "PROBE_BIAS_RAW",
+      "actual_net": "PROBE_BIAS_RAW"
+    },
+    "U20.8": {
+      "destination": "U20.7",
+      "expected_net": "PROBE_MUX_BUF",
+      "actual_net": "PROBE_MUX_BUF"
+    },
+    "U20.9": {
+      "destination": "U20.8",
+      "expected_net": "PROBE_MUX_BUF",
+      "actual_net": "PROBE_MUX_BUF"
+    },
+    "U20.10": {
+      "destination": "U20.9",
+      "expected_net": "PROBE_MUX_OUT",
+      "actual_net": "PROBE_MUX_OUT"
+    },
+    "U20.13": {
+      "destination": "U20.12",
+      "expected_net": "PROBE_TX_INLET",
+      "actual_net": "PROBE_TX_INLET"
+    },
+    "U20.14": {
+      "destination": "U20.13",
+      "expected_net": "PROBE_TX_INLET",
+      "actual_net": "PROBE_TX_INLET"
+    },
+    "U20.12": {
+      "destination": "U20.11",
+      "expected_net": "PROBE_TX_SET",
+      "actual_net": "PROBE_TX_SET"
+    },
+    "U20.5": {
+      "destination": "U20.4",
+      "expected_net": "PROBE_TX_SET",
+      "actual_net": "PROBE_TX_SET"
+    },
+    "U20.6": {
+      "destination": "U20.5",
+      "expected_net": "PROBE_TX_TANK",
+      "actual_net": "PROBE_TX_TANK"
+    },
+    "U20.7": {
+      "destination": "U20.6",
+      "expected_net": "PROBE_TX_TANK",
+      "actual_net": "PROBE_TX_TANK"
+    },
+    "U33.2": {
+      "destination": "U33.26",
+      "expected_net": "RESET_FILTER",
+      "actual_net": "RESET_FILTER"
+    },
+    "U36.2": {
+      "destination": "U36.3",
+      "expected_net": "SAFE_CLEAR_N",
+      "actual_net": "SAFE_CLEAR_N"
+    },
+    "U33.7": {
+      "destination": "U33.3",
+      "expected_net": "SPARE_B6",
+      "actual_net": "SPARE_B6"
+    },
+    "U33.21": {
+      "destination": "U33.17",
+      "expected_net": "SPARE_B7",
+      "actual_net": "SPARE_B7"
+    },
+    "U33.8": {
+      "destination": "U33.4",
+      "expected_net": "START_CMD_LED",
+      "actual_net": "START_CMD_LED"
+    },
+    "U33.1": {
+      "destination": "U33.25",
+      "expected_net": "START_FILTER",
+      "actual_net": "START_FILTER"
+    },
+    "U33.28": {
+      "destination": "U33.24",
+      "expected_net": "STOP_CMD_LED",
+      "actual_net": "STOP_CMD_LED"
+    },
+    "U33.3": {
+      "destination": "U33.27",
+      "expected_net": "STOP_SENSE",
+      "actual_net": "STOP_SENSE"
+    },
+    "U33.24": {
+      "destination": "U33.20",
+      "expected_net": "USB_RX_IND",
+      "actual_net": "USB_RX_IND"
+    },
+    "U33.23": {
+      "destination": "U33.19",
+      "expected_net": "USB_TX_IND",
+      "actual_net": "USB_TX_IND"
+    },
+    "U33.22": {
+      "destination": "U33.18",
+      "expected_net": "unconnected-(U33-GPA1-Pad18)",
+      "actual_net": "unconnected-(U33-GPA1-Pad18)"
+    },
+    "U33.25": {
+      "destination": "U33.21",
+      "expected_net": "unconnected-(U33-GPA4-Pad21)",
+      "actual_net": "unconnected-(U33-GPA4-Pad21)"
+    },
+    "U33.26": {
+      "destination": "U33.22",
+      "expected_net": "unconnected-(U33-GPA5-Pad22)",
+      "actual_net": "unconnected-(U33-GPA5-Pad22)"
+    },
+    "U33.27": {
+      "destination": "U33.23",
+      "expected_net": "unconnected-(U33-GPA6-Pad23)",
+      "actual_net": "unconnected-(U33-GPA6-Pad23)"
+    },
+    "U33.20": {
+      "destination": "U33.16",
+      "expected_net": "unconnected-(U33-INTA-Pad16)",
+      "actual_net": "unconnected-(U33-INTA-Pad16)"
+    },
+    "U33.19": {
+      "destination": "U33.15",
+      "expected_net": "unconnected-(U33-INTB-Pad15)",
+      "actual_net": "unconnected-(U33-INTB-Pad15)"
+    },
+    "U33.11": {
+      "destination": "U33.7",
+      "expected_net": "unconnected-(U33-NC-Pad7)",
+      "actual_net": "unconnected-(U33-NC-Pad7)"
+    },
+    "U33.14": {
+      "destination": "U33.10",
+      "expected_net": "unconnected-(U33-NC-Pad10)",
+      "actual_net": "unconnected-(U33-NC-Pad10)"
+    }
+  },
+  "removed": {
+    "U35.1": "unconnected-(U35-NC-Pad1)",
+    "U36.1": "unconnected-(U36-NC-Pad1)",
+    "C76.1": "+3V3",
+    "C76.2": "GND"
+  },
+  "added": {
+    "U33.29": "GND"
+  },
+  "errors": []
+}

@@ -1,0 +1,309 @@
+{
+  "board_sha256": "bf553702303b344c4da6c0d399d3cceb961b0df3baa4404fe1504379195062ab",
+  "baseline_sha256": "adb08066a8bc7982ceee277d8538a2765d2f3d4b154dd6c9f159d9917c44f436",
+  "mode": "routed",
+  "reference": "U33",
+  "part": "MCP23017-E/ML",
+  "center_mm": [
+    58.5,
+    48.0
+  ],
+  "angle_deg": 0.0,
+  "pins": [
+    {
+      "ml": 1,
+      "ss": 5,
+      "function": "GPB4",
+      "net": "AUTO_SENSE",
+      "local_mm": [
+        -2.85,
+        -1.95
+      ]
+    },
+    {
+      "ml": 2,
+      "ss": 6,
+      "function": "GPB5",
+      "net": "INTERLOCK_OK",
+      "local_mm": [
+        -2.85,
+        -1.3
+      ]
+    },
+    {
+      "ml": 3,
+      "ss": 7,
+      "function": "GPB6",
+      "net": "SPARE_B6",
+      "local_mm": [
+        -2.85,
+        -0.65
+      ]
+    },
+    {
+      "ml": 4,
+      "ss": 8,
+      "function": "GPB7",
+      "net": "START_CMD_LED",
+      "local_mm": [
+        -2.85,
+        0
+      ]
+    },
+    {
+      "ml": 5,
+      "ss": 9,
+      "function": "VDD",
+      "net": "+3V3",
+      "local_mm": [
+        -2.85,
+        0.65
+      ]
+    },
+    {
+      "ml": 6,
+      "ss": 10,
+      "function": "VSS",
+      "net": "GND",
+      "local_mm": [
+        -2.85,
+        1.3
+      ]
+    },
+    {
+      "ml": 7,
+      "ss": 11,
+      "function": "NC",
+      "net": "unconnected-(U33-NC-Pad7)",
+      "local_mm": [
+        -2.85,
+        1.95
+      ]
+    },
+    {
+      "ml": 8,
+      "ss": 12,
+      "function": "SCL",
+      "net": "I2C_SCL",
+      "local_mm": [
+        -1.95,
+        2.85
+      ]
+    },
+    {
+      "ml": 9,
+      "ss": 13,
+      "function": "SDA",
+      "net": "I2C_SDA",
+      "local_mm": [
+        -1.3,
+        2.85
+      ]
+    },
+    {
+      "ml": 10,
+      "ss": 14,
+      "function": "NC",
+      "net": "unconnected-(U33-NC-Pad10)",
+      "local_mm": [
+        -0.65,
+        2.85
+      ]
+    },
+    {
+      "ml": 11,
+      "ss": 15,
+      "function": "A0",
+      "net": "GND",
+      "local_mm": [
+        0,
+        2.85
+      ]
+    },
+    {
+      "ml": 12,
+      "ss": 16,
+      "function": "A1",
+      "net": "GND",
+      "local_mm": [
+        0.65,
+        2.85
+      ]
+    },
+    {
+      "ml": 13,
+      "ss": 17,
+      "function": "A2",
+      "net": "GND",
+      "local_mm": [
+        1.3,
+        2.85
+      ]
+    },
+    {
+      "ml": 14,
+      "ss": 18,
+      "function": "RESET_N",
+      "net": "MCU_EN",
+      "local_mm": [
+        1.95,
+        2.85
+      ]
+    },
+    {
+      "ml": 15,
+      "ss": 19,
+      "function": "INTB",
+      "net": "unconnected-(U33-INTB-Pad15)",
+      "local_mm": [
+        2.85,
+        1.95
+      ]
+    },
+    {
+      "ml": 16,
+      "ss": 20,
+      "function": "INTA",
+      "net": "unconnected-(U33-INTA-Pad16)",
+      "local_mm": [
+        2.85,
+        1.3
+      ]
+    },
+    {
+      "ml": 17,
+      "ss": 21,
+      "function": "GPA0",
+      "net": "SPARE_B7",
+      "local_mm": [
+        2.85,
+        0.65
+      ]
+    },
+    {
+      "ml": 18,
+      "ss": 22,
+      "function": "GPA1",
+      "net": "unconnected-(U33-GPA1-Pad18)",
+      "local_mm": [
+        2.85,
+        0
+      ]
+    },
+    {
+      "ml": 19,
+      "ss": 23,
+      "function": "GPA2",
+      "net": "USB_TX_IND",
+      "local_mm": [
+        2.85,
+        -0.65
+      ]
+    },
+    {
+      "ml": 20,
+      "ss": 24,
+      "function": "GPA3",
+      "net": "USB_RX_IND",
+      "local_mm": [
+        2.85,
+        -1.3
+      ]
+    },
+    {
+      "ml": 21,
+      "ss": 25,
+      "function": "GPA4",
+      "net": "unconnected-(U33-GPA4-Pad21)",
+      "local_mm": [
+        2.85,
+        -1.95
+      ]
+    },
+    {
+      "ml": 22,
+      "ss": 26,
+      "function": "GPA5",
+      "net": "unconnected-(U33-GPA5-Pad22)",
+      "local_mm": [
+        1.95,
+        -2.85
+      ]
+    },
+    {
+      "ml": 23,
+      "ss": 27,
+      "function": "GPA6",
+      "net": "unconnected-(U33-GPA6-Pad23)",
+      "local_mm": [
+        1.3,
+        -2.85
+      ]
+    },
+    {
+      "ml": 24,
+      "ss": 28,
+      "function": "GPA7",
+      "net": "STOP_CMD_LED",
+      "local_mm": [
+        0.65,
+        -2.85
+      ]
+    },
+    {
+      "ml": 25,
+      "ss": 1,
+      "function": "GPB0",
+      "net": "START_FILTER",
+      "local_mm": [
+        0,
+        -2.85
+      ]
+    },
+    {
+      "ml": 26,
+      "ss": 2,
+      "function": "GPB1",
+      "net": "RESET_FILTER",
+      "local_mm": [
+        -0.65,
+        -2.85
+      ]
+    },
+    {
+      "ml": 27,
+      "ss": 3,
+      "function": "GPB2",
+      "net": "STOP_SENSE",
+      "local_mm": [
+        -1.3,
+        -2.85
+      ]
+    },
+    {
+      "ml": 28,
+      "ss": 4,
+      "function": "GPB3",
+      "net": "MAN_SENSE",
+      "local_mm": [
+        -1.95,
+        -2.85
+      ]
+    },
+    {
+      "ml": 29,
+      "ss": null,
+      "function": "EP",
+      "net": "GND",
+      "local_mm": [
+        0,
+        0
+      ]
+    }
+  ],
+  "netlist_sha256": "31217d5539380049655f8320a20feee38aa2b21afea81d0b19fe312f32938896",
+  "ep_paste_apertures": 9,
+  "pin1_marker_cosine": 1.0,
+  "vss_connected_to_ep": true,
+  "ep_clear_of_via_drills": true
+}

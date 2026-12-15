@@ -12,7 +12,7 @@ The tank terminal faces up. The inlet, USB-C and panel connections face right. B
 
 The nominal assembly measures **84 × 92.45 × 27.68 mm**. Depth is unchanged. The fold-up template rounds up to 84 × 93 × 30 mm before supports, leads, housing and cables. Print at 100% and check the 50 mm scale. Verify the new mounting pattern, especially H2 beside USB-C, and the closed-door clearance on the actual isolated starter. Test the starter load and temperature rise before field use.
 
-The [component consolidation study](../../docs/v2-integration-study.md) compares two future layouts with the signed board. Both alternatives are exploratory.
+The [component consolidation study](../../docs/v2-integration-study.md) compares two future layouts with the signed board. The [routed V3.0 main board](../v3/README.md) implements the smaller U20, U22 and U33 packages and a dual Schmitt buffer.
 
 ## Previous V2.1 layout
 
