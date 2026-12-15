@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pump controller · V2.2</title>
+<script type="module" src="https://unpkg.com/@google/model-viewer@4.1.0/dist/model-viewer.min.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 "Inter",system-ui,sans-serif;background:#f4f6f5;color:#183732}
+main{max-width:1180px;margin:0 auto;padding:22px}header{display:flex;align-items:baseline;justify-content:space-between;gap:14px}h1{font-size:clamp(24px,3vw,40px);letter-spacing:-.04em;margin:.2em 0}a{color:#116858}header p{font-variant-numeric:tabular-nums;color:#45675e}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.stage{background:white;border:1px solid #cdd9d3;border-radius:12px;overflow:hidden}.bar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;padding:12px;border-bottom:1px solid #d4ddd8}.bar nav{margin:0}
+button{font:inherit;background:#fff;color:#264e42;border:1px solid #b6c9bf;border-radius:6px;padding:6px 13px;cursor:pointer}button[aria-pressed=true]{background:#175d4b;color:white;border-color:#175d4b}figure{margin:0;height:clamp(420px,66vh,810px);background:#eef2ee;position:relative}figure img,model-viewer{width:100%;height:100%;object-fit:contain}figure img{position:absolute;inset:0}model-viewer{z-index:1;position:relative;--poster-color:transparent}[hidden]{display:none!important}footer{display:flex;flex-wrap:wrap;gap:10px 20px;margin:15px 0 5px}#det{margin:8px 0 0;font-size:14px;color:#49645a}
+</style></head><body><main>
+<header><h1>Pump controller V2.2</h1><p id="size"></p></header>
+<div class="stage"><div class="bar">
+<nav aria-label="Assembly"><button data-part="main">V2.2</button><button data-part="old">V2.1</button><button data-part="door">Door panel</button></nav>
+<nav aria-label="View"><button data-mode="pcb">PCB</button><button data-mode="front">Top</button><button data-mode="iso">3D view</button><button data-mode="rotate">Rotate model</button></nav></div>
+<figure><img id="img" src="iso.png" alt="KiCad three-dimensional view of the routed main board"><model-viewer id="model" hidden camera-controls interaction-prompt="none" shadow-intensity=".8" camera-orbit="35deg 35deg auto" alt="Rotatable board model"></model-viewer></figure></div>
+<p id="det"></p><footer><a id="full" href="iso.png">Full-size image</a><a id="cad" href="main.glb" download>Download 3D model</a><a href="../../../../output/pdf/v22-fit-check.pdf" target="_blank">V2.2 · Print a fold-up model</a><a href="fit.svg" target="_blank">V2.2 · Mounting holes</a><a href="kk-circuits.png" target="_blank">KK Circuits · Rev 2.2 close-up</a><a href="kk-circuits.svg" download>Signature SVG</a></footer>
+<script>
+const boards={main:{label:"V2.2 main board",size:"84 × 92 mm",pcb:"top.svg",iso:"iso.png",front:"front.png",model:"main.glb"},old:{label:"V2.1",size:"89 × 97.5 mm",pcb:"../slim/top.svg",iso:"../slim/iso.png",front:"../slim/front.png",model:"../slim/main.glb"},door:{label:"Door panel",size:"60 × 45 mm",pcb:"../door-panel-pcb.svg",iso:"../door-panel-display-iso.png",model:"../door-panel-with-display.glb"}};
+const params=new URLSearchParams(location.search);let part=["old","door"].includes(params.get("part"))?params.get("part"):"main",mode=["pcb","front","iso","rotate"].includes(params.get("view"))?params.get("view"):"iso";
+const elem=id=>document.getElementById(id),model=elem("model");
+function update(){
+ if(part==="door"&&mode==="front") mode="iso";
+ document.querySelector('[data-mode="front"]').hidden=part==="door";
+ const data=boards[part],rot=mode==="rotate",img=elem("img"),picture=mode==="pcb"?data.pcb:mode==="front"?data.front:data.iso;
+ document.querySelectorAll("[data-part]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.part===part));
+ document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===mode));
+ elem("size").textContent=data.label+" · "+data.size;img.src=picture;img.alt=data.label+(mode==="pcb"?" top copper and component placement":" CAD rendering");
+ model.hidden=!rot;img.hidden=rot&&model.loaded&&model.getAttribute("src")===data.model;
+ if(rot){model.setAttribute("poster",data.iso);if(model.getAttribute("src")!==data.model)model.setAttribute("src",data.model)}
+ elem("det").textContent=part==="door"?"Door-mounted OLED and five controls. The display model shows its nominal envelope.":mode==="front"?"The tank connector faces up, the inlet connector faces right, and both relay terminals face down. Allow extra room for plugs and wires.":part==="old"?"V2.2 saves 5 mm in width and 5.5 mm in height. Both versions have the same nominal depth.":mode==="pcb"?"Front copper, component outlines and silkscreen. Open the KiCad project to inspect the inner and rear layers.":"10.9% less PCB area than V2.1 and 34.8% less than the printed R4. The assembly spans about 27.7 mm in depth before supports and wiring. Major components use nominal models.";
+ if(rot&&!customElements.get("model-viewer")){elem("det").textContent="The rotatable view requires a connection. You can also open the downloaded GLB in a 3D viewer."}
+ elem("full").href=picture;elem("cad").href=data.model;const u=new URL(location.href);u.searchParams.set("part",part);u.searchParams.set("view",mode);if(location.protocol!=="file:")history.replaceState(null,"",u);
+}
+document.querySelectorAll("[data-part]").forEach(b=>b.onclick=()=>{part=b.dataset.part;update()});
+document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;update()});
+model.addEventListener("load",()=>elem("img").hidden=mode==="rotate"&&!model.hidden);
+model.addEventListener("error",()=>{elem("img").hidden=false;model.hidden=true;elem("det").textContent="The interactive viewer could not load. The KiCad render and downloadable model are available."});
+customElements.whenDefined("model-viewer").then(update);
+update();
+</script></main></body></html>

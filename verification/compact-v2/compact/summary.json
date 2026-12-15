@@ -1,0 +1,129 @@
+{
+  "revision": "V2.2",
+  "status": "Routed prototype. Cabinet fit, electrical ratings, thermal rise and switching duty require physical verification.",
+  "pcb_sha256": "adb08066a8bc7982ceee277d8538a2765d2f3d4b154dd6c9f159d9917c44f436",
+  "baseline_boards": {
+    "r4": {
+      "board_sha256": "aa42bb44df6f596b3816f96efeb5fa558c9cb4cb15f2258c126ab0f74a67228f",
+      "edge_mm": [
+        100.0,
+        118.5
+      ],
+      "area_mm2": 11850.0
+    },
+    "v2": {
+      "board_sha256": "71735fc289ea22c095855d6fc399f5086993965702714cc671afde071adccf86",
+      "edge_mm": [
+        91.0,
+        107.0
+      ],
+      "area_mm2": 9737.0
+    },
+    "v2_1": {
+      "board_sha256": "01bc4fa90a176456d77d0303dc9bdb41050d500b390672ce0e298a538db48ff0",
+      "edge_mm": [
+        89.0,
+        97.5
+      ],
+      "area_mm2": 8677.5
+    },
+    "v2_2": {
+      "board_sha256": "adb08066a8bc7982ceee277d8538a2765d2f3d4b154dd6c9f159d9917c44f436",
+      "edge_mm": [
+        84.0,
+        92.0
+      ],
+      "area_mm2": 7728.0
+    }
+  },
+  "area_saved_percent": {
+    "r4": 34.78,
+    "v2": 20.63,
+    "v2_1": 10.94
+  },
+  "parts": {
+    "K1": "G5RL-1-E-HR DC5",
+    "K2": "G5RL-1-E-HR DC5",
+    "J30": "1711738",
+    "J35": "1711738",
+    "U1": "RACM06E-05SK/277"
+  },
+  "field_segments": 24,
+  "outer_track_width_mm": 2.8,
+  "series_vias": 0,
+  "original_contact_geometry": true,
+  "minimum_projected_mm": {
+    "SELV/LIVE": 8.3493,
+    "SELV/STARTER_FIELD": 8.0851,
+    "STARTER_FIELD/LIVE": 8.1228
+  },
+  "modeled_assembly_mm": [
+    84.0,
+    92.45,
+    27.68
+  ],
+  "paper_model_mm": [
+    84,
+    93,
+    30
+  ],
+  "kicad_version": "10.0.8",
+  "checks": {
+    "main": {
+      "results": {
+        "violations": 0,
+        "unconnected_items": 0,
+        "schematic_parity": 0,
+        "erc_violations": 0
+      },
+      "source_sha256": {
+        "hardware/v2/compact-main/pump-direct.kicad_pcb": "adb08066a8bc7982ceee277d8538a2765d2f3d4b154dd6c9f159d9917c44f436",
+        "hardware/v2/compact-main/pump-direct.kicad_sch": "2dd2ff6b1e67033bb029c05c2f78a07d99980f837ed5ca8c58f1b7cbdd74915e",
+        "hardware/v2/compact-main/pump-direct.kicad_pro": "63eadb22ee43b5bd4c76f0d96e0289667979d14ac087829d6cfbd70f1fedbbc6",
+        "hardware/v2/compact-main/pump-direct.kicad_dru": "3d48773c7d6f783c929a94cd7cd5dce3f43d4c14635f0f364a3e85b2154a59fa"
+      }
+    },
+    "panel": {
+      "results": {
+        "violations": 0,
+        "unconnected_items": 0,
+        "schematic_parity": 0,
+        "erc_violations": 0
+      },
+      "source_sha256": {
+        "hardware/v2/panel/pump-panel-rev-f.kicad_pcb": "447fb910eabbe8229325a4e1f2d429e936c31d8784a75c68e4c0988e4e63ec04",
+        "hardware/v2/panel/pump-panel-rev-f.kicad_sch": "c70aed4a88f886ed6437cf13e6de99c2a7e6e5bd579abd798cf3047b34715e5a",
+        "hardware/v2/panel/pump-panel-rev-f.kicad_pro": "7b9aa7bc1d78397724543f6b95612154c480eaedb2eb4d2772ec8b566e62b54b",
+        "hardware/v2/panel/pump-panel-rev-f.kicad_dru": "221177c8e3c714c06e929063386ccdfe17b9fc024e3fcbf13aed4b1d79d89802"
+      }
+    }
+  },
+  "reports_sha256": {
+    "assembly.json": "b9b8ddeeecb4ad73858fcea908b6c08a8394af6ae8a381c532178f54db5786ec",
+    "inner-reference.json": "c5f2e9870df7994c5a6acb1e6224e1193b0f04cbb5fd50ca55745b162fa7194d",
+    "main-drc.json": "4c06b73ce68420f3c5a425a5f068bb6cb715b4fae4e42d4ab7fb414afef696d5",
+    "main-erc.json": "7ff1f46f326eceeb0d4c7fd109a06aed182fdde0cfceabc7a3995053aa035602",
+    "mounting.json": "6330ef6a161c02f208343793e8067bde95762d5f582fd88b0d3d5e710f770406",
+    "panel-drc.json": "97b9178028a7338a6e66c5c3e62cf179450b68540cbdeb82409163557aba8f2e",
+    "panel-erc.json": "2e6ec9cbd8c64acfadd5e2474e6096f9bbf0c982363eb7831915e68db1861131",
+    "power.json": "7dc31f71d76ca0763e2928600d693ce84a94ac10c75d3c396873a73417659b15",
+    "return-paths.json": "7e5124db10cf8d9fb755d14b3083bcdaeaf8f65665ef481070677b3691784218",
+    "signature.json": "4ef75a6c15acd70016cd94312910b4a2d7033132a23aa651d3303937e7d7d79b",
+    "size-comparison.json": "7241d8d486db3c258b81df51d44d7611cfe80c03d758ae3321fd3732568af207",
+    "spacing.json": "008d7a47eb4c72d3ace8564eb1d6e65468c268fa10c57008f4442e4b23e03798",
+    "usb.json": "223641e844d8957ae3e88d7b820b7ffce46650e1de09fe6906835a5d7768f2b9"
+  },
+  "visuals_sha256": {
+    "docs/3d/v2/compact/depth.json": "4b7d33782286e5671f5bc80c1cba26e724f51f34f8e589b100d1c0e7f3dc87c9",
+    "docs/3d/v2/compact/fit.svg": "81684016bdade5b76dab2cd1536993d2133f3fbca696b190c6cf129ad7becc23",
+    "docs/3d/v2/compact/front.png": "248959fa8d3182b6843715bac96177c42443a58c5e1f931f750c7607ca0d8fac",
+    "docs/3d/v2/compact/index.html": "b97cb2811101d0f22189c55bfee50569c65adc4dbd8ba09b2579cc0374853b55",
+    "docs/3d/v2/compact/iso.png": "c1ad84e7c2dfd414a4e17974f6c388270ed21a331401973d5f77827c7a21ea2a",
+    "docs/3d/v2/compact/kk-circuits.png": "590adc0aa6aa48bce3948a11a89f86773b5b479677a69b4cdb086af7ac1d66ab",
+    "docs/3d/v2/compact/kk-circuits.svg": "525998c3700d20cd76ea08bb596f0243921ca102ac0d4b4eb14d84f6ac0b2718",
+    "docs/3d/v2/compact/main.glb": "d76a0b445751ca599b43b90290ea91dbf1c17cae0008234345a25a3d380b3596",
+    "docs/3d/v2/compact/pcb.png": "8ff0a447284f4720ade8b780c7b060df9c4be1106c46b12fcc65b1ecd8fbdb87",
+    "docs/3d/v2/compact/top.svg": "01660dcae75c16f1d4bafa5e44eabb550d5e7ea214e6cfbbfc3c13beeba2dff6",
+    "output/pdf/v22-fit-check.pdf": "b8b7379eece9e5c8bc11b61b3b576979cbb26eabb2fde8f10fbc7fda8c9c0247"
+  }
+}

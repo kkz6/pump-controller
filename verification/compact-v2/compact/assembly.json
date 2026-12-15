@@ -1,0 +1,80 @@
+{
+  "board_sha256": "adb08066a8bc7982ceee277d8538a2765d2f3d4b154dd6c9f159d9917c44f436",
+  "board_mm": [
+    84.0,
+    92.0
+  ],
+  "same_component_and_pad_inventory_as_r4": true,
+  "footprint_count": 242,
+  "pin1_marker_errors": [],
+  "marker_groups": 34,
+  "checked_cathode_bars": [
+    "D30",
+    "D31",
+    "D32",
+    "D35",
+    "D40",
+    "D41",
+    "D43",
+    "D44",
+    "D60",
+    "D61"
+  ],
+  "positive_mark": "C1",
+  "drill_centers_from_top_left_mm": {
+    "H1": [
+      12.1,
+      4.4
+    ],
+    "H2": [
+      80.4,
+      4.53
+    ],
+    "H3": [
+      80.0,
+      88.0
+    ],
+    "H4": [
+      34.47,
+      88.0
+    ]
+  },
+  "minimum_supply_track_width_mm": {
+    "MAINS_L": 0.5,
+    "MAINS_N": 0.5,
+    "L_FUSED": 0.5,
+    "L_PROTECTED": 0.5,
+    "PSU_5V_RAW": 0.5
+  },
+  "baseline_minimum_supply_track_width_mm": {
+    "MAINS_L": 0.5,
+    "MAINS_N": 0.18,
+    "L_FUSED": 0.5,
+    "L_PROTECTED": 0.5,
+    "PSU_5V_RAW": 0.5
+  },
+  "unchanged_source_files": {
+    "bom.csv": "012c12ecb256608099615df0f0d815ec0074eeb5ca3934441dc9ba66393d5e99",
+    "controls_conditioning.kicad_sch": "e0e3eda39318e5749a1406108aaf3cb600da021e178db457cd542d8388ac987a",
+    "local_controls_1.kicad_sch": "260b5f8d018f19ef62a3b7f108ad6e8730416971420f40c063ad4c7a5134d8e6",
+    "local_controls_2.kicad_sch": "350ac04521764e209001408856f67a7541b027658c850f6359b79a62da8f9fc4",
+    "mcu.kicad_sch": "19948753d562c785d357aee8e450548af4e6b2f6667a5a59533376c330c1aaa1",
+    "mechanical.kicad_sch": "2cf11d493e98bae2417a5a99c764ab65038d11d77784b3ee223172c94ddc077f",
+    "meter_ic.kicad_sch": "0f56188068264f19b7cfeb5a1b61e00cee24689ba021681bb3c9036560177ca9",
+    "meter_inputs.kicad_sch": "dbdad303a14ac39a50b9621b63da832390f7f53c2a4d438ce46cf40c9335cc04",
+    "meter_isolation.kicad_sch": "929c830159b111851d9f1fbd12e6886d471ea124ee9e18c941077e7aae3c9e79",
+    "power.kicad_sch": "2f85df7fa2f16ccc7eb72f09b8c1049d4f82dfb493b29d8dccfcb82317bde349",
+    "power_flags.kicad_sch": "4ae5d5df0e517f93746d58260e4f25d0cf27f177afea8e8c0f2ebf0abc216448",
+    "probes_1.kicad_sch": "2a8af0ed0ea02c6981bd3d9f0d3cfe4a8306b27cd56b1da2a59a6e2ebaf86232",
+    "probes_2.kicad_sch": "5569c3a27e24e6f83b76892fe1790f7cac2531c601028c8ddf56597ce558a3a7",
+    "probes_3.kicad_sch": "d4fcb88468fdf23359d305e4cf74a4d84594cf36fe139b0ee035603c6046248b",
+    "probes_4.kicad_sch": "5568a54379dd0ecb48e374113b13f426012d8a4b9906dc6acbc963db816f1547",
+    "pump-direct.kicad_dru": "3d48773c7d6f783c929a94cd7cd5dce3f43d4c14635f0f364a3e85b2154a59fa",
+    "pump-direct.kicad_pro": "63eadb22ee43b5bd4c76f0d96e0289667979d14ac087829d6cfbd70f1fedbbc6",
+    "pump-direct.kicad_sch": "2dd2ff6b1e67033bb029c05c2f78a07d99980f837ed5ca8c58f1b7cbdd74915e",
+    "relay_protection_1.kicad_sch": "de4fcc293bbe317a71c9f446f25f35afca950eaf32c496dd165fe865d88610ea",
+    "relay_protection_2.kicad_sch": "98a7491868dcaea71c7ed2f78a3bbab8758f2e1aef064ed62b23306a603fe721",
+    "service_inhibit.kicad_sch": "31c1505a495d83135471d87db1772c3d658ca3327d1b8584c143288e20105864",
+    "usb_service.kicad_sch": "e6e3d85e5f35027f70530e9e85a8fdefd75f41fafb8e78f93155124796b38a08"
+  }
+}

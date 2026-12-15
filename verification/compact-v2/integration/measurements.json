@@ -1,0 +1,585 @@
+{
+  "board": "V2.2",
+  "sha256": "adb08066a8bc7982ceee277d8538a2765d2f3d4b154dd6c9f159d9917c44f436",
+  "scope": "Local footprint bounding boxes only. Board coordinates in mm from KiCad, board corners at (11,8) and (95,100). Compare same-face boxes. Does not test land patterns, through pads, electrical clearances, cable access or routability.",
+  "footprints": 242,
+  "mechanical": 4,
+  "DNP": [
+    "R2"
+  ],
+  "electronic_parts": 237,
+  "analysis_groups": [
+    "U20",
+    "U21",
+    "U22",
+    "U33",
+    "R106",
+    "R107",
+    "R108",
+    "R109",
+    "R114",
+    "C103",
+    "C104"
+  ],
+  "all_front_back_boxes_mm2": [
+    4805.469,
+    1136.481
+  ],
+  "five_large_parts_mm2": [
+    1933.239,
+    0
+  ],
+  "edge_boxes_80x92_symmetric": [
+    "C243",
+    "D111",
+    "F1",
+    "H2",
+    "H3",
+    "J1",
+    "J10",
+    "J2",
+    "J21",
+    "J32",
+    "J40",
+    "R172",
+    "R245",
+    "R260",
+    "R261",
+    "U42"
+  ],
+  "previous_77_5x93_open_links": {
+    "all": 80,
+    "probe_or_mux": 32,
+    "mux_a": 5
+  },
+  "local_trials": {
+    "V2.2": {
+      "group_parts": 11,
+      "parts_saved": 0,
+      "front_back_boxes_mm2": [
+        192.377,
+        53.001
+      ],
+      "front_back_saved_mm2": [
+        0.0,
+        0.0
+      ],
+      "group_box_intersections": [
+        [
+          "C20",
+          "U33"
+        ]
+      ],
+      "J32_intersections_after_2mm_shift_left": [
+        "C103",
+        "C121",
+        "C125",
+        "R116",
+        "R133",
+        "U21"
+      ],
+      "affected": {
+        "U20": {
+          "bb": [
+            68.105,
+            53.205,
+            75.895,
+            58.795
+          ],
+          "layer": "B.Cu"
+        },
+        "U33": {
+          "bb": [
+            53.755,
+            42.605,
+            63.245,
+            53.395
+          ],
+          "layer": "F.Cu"
+        },
+        "U21": {
+          "bb": [
+            80.355,
+            53.205,
+            88.145,
+            58.795
+          ],
+          "layer": "F.Cu"
+        },
+        "U22": {
+          "bb": [
+            74.825,
+            48.205,
+            81.175,
+            51.795
+          ],
+          "layer": "F.Cu"
+        },
+        "C103": {
+          "bb": [
+            86.325,
+            50.095,
+            87.875,
+            53.145
+          ],
+          "layer": "F.Cu"
+        },
+        "C104": {
+          "bb": [
+            81.25,
+            47.7,
+            82.8,
+            50.75
+          ],
+          "layer": "F.Cu"
+        },
+        "R106": {
+          "bb": [
+            74.725,
+            42.475,
+            76.275,
+            45.525
+          ],
+          "layer": "F.Cu"
+        },
+        "R107": {
+          "bb": [
+            72.975,
+            45.725,
+            76.025,
+            47.275
+          ],
+          "layer": "F.Cu"
+        },
+        "R108": {
+          "bb": [
+            73.975,
+            43.225,
+            77.025,
+            44.775
+          ],
+          "layer": "B.Cu"
+        },
+        "R109": {
+          "bb": [
+            78.975,
+            46.225,
+            82.025,
+            47.775
+          ],
+          "layer": "B.Cu"
+        },
+        "R114": {
+          "bb": [
+            76.975,
+            59.225,
+            80.025,
+            60.775
+          ],
+          "layer": "F.Cu"
+        }
+      },
+      "J32_2mm_inboard_box_trial": {
+        "C121": {
+          "bb": [
+            83.125,
+            43.825,
+            86.175,
+            45.375
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": false,
+          "distance_mm": 2.828
+        },
+        "C125": {
+          "bb": [
+            84.455,
+            39.025,
+            86.005,
+            42.075
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": true,
+          "distance_mm": 1.25
+        },
+        "R133": {
+          "bb": [
+            83.025,
+            42.225,
+            86.075,
+            43.775
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": false,
+          "distance_mm": 2.016
+        },
+        "R116": {
+          "bb": [
+            80.585,
+            40.775,
+            82.935,
+            45.425
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": true,
+          "distance_mm": 4.191
+        },
+        "U21": {
+          "bb": [
+            80.455,
+            52.855,
+            86.045,
+            60.645
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": true,
+          "distance_mm": 1.25
+        },
+        "C103": {
+          "bb": [
+            79.575,
+            46.095,
+            82.625,
+            47.645
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": true,
+          "distance_mm": 7.653
+        },
+        "J32": {
+          "bb": [
+            86.255,
+            37.225,
+            92.745,
+            56.775
+          ],
+          "layer": "F.Cu",
+          "distance_mm": 2,
+          "quarter_turn": false
+        }
+      }
+    },
+    "small_packages": {
+      "group_parts": 11,
+      "parts_saved": 0,
+      "front_back_boxes_mm2": [
+        97.708,
+        20.345
+      ],
+      "front_back_saved_mm2": [
+        94.669,
+        32.656
+      ],
+      "group_box_intersections": [],
+      "J32_intersections_after_2mm_shift_left": [
+        "C103",
+        "C121",
+        "C125",
+        "R116",
+        "R133"
+      ],
+      "affected": {
+        "U33_ML": {
+          "bb": [
+            54.9,
+            44.4,
+            62.1,
+            51.6
+          ],
+          "layer": "F.Cu"
+        },
+        "U20_RUC": {
+          "bb": [
+            70.35,
+            54.35,
+            73.65,
+            57.65
+          ],
+          "layer": "B.Cu"
+        },
+        "U21_RSV": {
+          "bb": [
+            81.6,
+            54.05,
+            84.8,
+            57.95
+          ],
+          "layer": "F.Cu"
+        },
+        "U22_RUG": {
+          "bb": [
+            76.375,
+            48.5,
+            79.625,
+            51.5
+          ],
+          "layer": "F.Cu"
+        },
+        "C103": {
+          "bb": [
+            86.325,
+            50.095,
+            87.875,
+            53.145
+          ],
+          "layer": "F.Cu"
+        },
+        "C104": {
+          "bb": [
+            81.25,
+            47.7,
+            82.8,
+            50.75
+          ],
+          "layer": "F.Cu"
+        },
+        "R106": {
+          "bb": [
+            74.725,
+            42.475,
+            76.275,
+            45.525
+          ],
+          "layer": "F.Cu"
+        },
+        "R107": {
+          "bb": [
+            72.975,
+            45.725,
+            76.025,
+            47.275
+          ],
+          "layer": "F.Cu"
+        },
+        "R108": {
+          "bb": [
+            73.975,
+            43.225,
+            77.025,
+            44.775
+          ],
+          "layer": "B.Cu"
+        },
+        "R109": {
+          "bb": [
+            78.975,
+            46.225,
+            82.025,
+            47.775
+          ],
+          "layer": "B.Cu"
+        },
+        "R114": {
+          "bb": [
+            76.975,
+            59.225,
+            80.025,
+            60.775
+          ],
+          "layer": "F.Cu"
+        }
+      },
+      "J32_2mm_inboard_box_trial": {
+        "C103": {
+          "bb": [
+            82.325,
+            50.845,
+            83.875,
+            53.895
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": false,
+          "distance_mm": 4.07
+        },
+        "C121": {
+          "bb": [
+            83.125,
+            43.825,
+            86.175,
+            45.375
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": false,
+          "distance_mm": 2.828
+        },
+        "C125": {
+          "bb": [
+            84.455,
+            39.025,
+            86.005,
+            42.075
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": true,
+          "distance_mm": 1.25
+        },
+        "R133": {
+          "bb": [
+            83.025,
+            42.225,
+            86.075,
+            43.775
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": false,
+          "distance_mm": 2.016
+        },
+        "R116": {
+          "bb": [
+            80.585,
+            40.775,
+            82.935,
+            45.425
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": true,
+          "distance_mm": 4.191
+        },
+        "J32": {
+          "bb": [
+            86.255,
+            37.225,
+            92.745,
+            56.775
+          ],
+          "layer": "F.Cu",
+          "distance_mm": 2,
+          "quarter_turn": false
+        }
+      }
+    },
+    "integrated_adc": {
+      "group_parts": 6,
+      "parts_saved": 5,
+      "front_back_boxes_mm2": [
+        86.273,
+        10.89
+      ],
+      "front_back_saved_mm2": [
+        106.104,
+        42.111
+      ],
+      "group_box_intersections": [],
+      "J32_intersections_after_2mm_shift_left": [
+        "C121",
+        "C125",
+        "R116",
+        "R133"
+      ],
+      "affected": {
+        "U33_ML": {
+          "bb": [
+            54.9,
+            44.4,
+            62.1,
+            51.6
+          ],
+          "layer": "F.Cu"
+        },
+        "U20_RUC": {
+          "bb": [
+            70.35,
+            54.35,
+            73.65,
+            57.65
+          ],
+          "layer": "B.Cu"
+        },
+        "U_ADC": {
+          "bb": [
+            80.2,
+            53.25,
+            84.7,
+            57.75
+          ],
+          "layer": "F.Cu"
+        },
+        "C_A": {
+          "bb": [
+            80.575,
+            51.445,
+            83.625,
+            52.995
+          ],
+          "layer": "F.Cu"
+        },
+        "C_B": {
+          "bb": [
+            79.675,
+            57.925,
+            82.725,
+            59.475
+          ],
+          "layer": "F.Cu"
+        },
+        "C_REF": {
+          "bb": [
+            82.945,
+            57.925,
+            85.995,
+            59.475
+          ],
+          "layer": "F.Cu"
+        }
+      },
+      "J32_2mm_inboard_box_trial": {
+        "C121": {
+          "bb": [
+            83.125,
+            43.825,
+            86.175,
+            45.375
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": false,
+          "distance_mm": 2.828
+        },
+        "C125": {
+          "bb": [
+            84.455,
+            39.025,
+            86.005,
+            42.075
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": true,
+          "distance_mm": 1.25
+        },
+        "R133": {
+          "bb": [
+            83.025,
+            42.225,
+            86.075,
+            43.775
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": false,
+          "distance_mm": 2.016
+        },
+        "R116": {
+          "bb": [
+            80.585,
+            40.775,
+            82.935,
+            45.425
+          ],
+          "layer": "F.Cu",
+          "quarter_turn": true,
+          "distance_mm": 4.191
+        },
+        "J32": {
+          "bb": [
+            86.255,
+            37.225,
+            92.745,
+            56.775
+          ],
+          "layer": "F.Cu",
+          "distance_mm": 2,
+          "quarter_turn": false
+        }
+      }
+    }
+  },
+  "connector_trial_scope": "Move J32 left by 2 mm and attempt to reseat its immediate blockers on the same face with 0.25 mm translation steps and optional quarter turns. Search up to 10 mm from each previous centre. No pad, trace, clearance, bypass proximity or finished edge approval. Treat both geometries as local packing estimates."
+}

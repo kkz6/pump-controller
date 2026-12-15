@@ -1,0 +1,94 @@
+{
+  "board_sha256": "adb08066a8bc7982ceee277d8538a2765d2f3d4b154dd6c9f159d9917c44f436",
+  "scope": "Concentric circular support diameter in mm. Nominal XY to board edge and nearest footprint courtyard bounding box on either side. Footprint bounds used when courtyard unavailable. Excludes hardware tolerances, electrical insulation, lead tails and harness.",
+  "holes": {
+    "H1": {
+      "hole_x_y_drill_mm": [
+        12.1,
+        4.4,
+        3.2
+      ],
+      "nearest_footprint_box": "J1",
+      "post_edge_margins_mm": {
+        "6": {
+          "board": 1.4,
+          "footprint_box": 0.723
+        },
+        "7": {
+          "board": 0.9,
+          "footprint_box": 0.223
+        },
+        "8": {
+          "board": 0.4,
+          "footprint_box": -0.277
+        }
+      }
+    },
+    "H2": {
+      "hole_x_y_drill_mm": [
+        80.4,
+        4.53,
+        3.2
+      ],
+      "nearest_footprint_box": "J40",
+      "post_edge_margins_mm": {
+        "6": {
+          "board": 0.6,
+          "footprint_box": 0.725
+        },
+        "7": {
+          "board": 0.1,
+          "footprint_box": 0.225
+        },
+        "8": {
+          "board": -0.4,
+          "footprint_box": -0.275
+        }
+      }
+    },
+    "H3": {
+      "hole_x_y_drill_mm": [
+        80.0,
+        88.0,
+        3.2
+      ],
+      "nearest_footprint_box": "K2",
+      "post_edge_margins_mm": {
+        "6": {
+          "board": 1.0,
+          "footprint_box": 5.363
+        },
+        "7": {
+          "board": 0.5,
+          "footprint_box": 4.863
+        },
+        "8": {
+          "board": 0.0,
+          "footprint_box": 4.363
+        }
+      }
+    },
+    "H4": {
+      "hole_x_y_drill_mm": [
+        34.47,
+        88.0,
+        3.2
+      ],
+      "nearest_footprint_box": "J30",
+      "post_edge_margins_mm": {
+        "6": {
+          "board": 1.0,
+          "footprint_box": 3.745
+        },
+        "7": {
+          "board": 0.5,
+          "footprint_box": 3.245
+        },
+        "8": {
+          "board": 0.0,
+          "footprint_box": 2.745
+        }
+      }
+    }
+  }
+}

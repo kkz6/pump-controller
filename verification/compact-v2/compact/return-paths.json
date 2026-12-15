@@ -1,0 +1,98 @@
+{
+  "USB_DM_MCU": {
+    "trace_length_mm": 2.219,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "USB_DP_MCU": {
+    "trace_length_mm": 2.219,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "USB_PROT_DP": {
+    "trace_length_mm": 10.927,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "USB_PROT_DM": {
+    "trace_length_mm": 7.928,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "USB_CONN_DM": {
+    "trace_length_mm": 5.288,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "USB_CONN_DP": {
+    "trace_length_mm": 5.279,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "BUCK_SW": {
+    "trace_length_mm": 2.145,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "USB_DP": {
+    "trace_length_mm": 11.584,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "USB_DM": {
+    "trace_length_mm": 13.89,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "M_XIN": {
+    "trace_length_mm": 15.063,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "M_XOUT": {
+    "trace_length_mm": 24.366,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "M_VINTA": {
+    "trace_length_mm": 4.968,
+    "sampled_unreferenced_mm": 1.066,
+    "sample_gaps": [
+      {
+        "start": [
+          28.517,
+          47.483
+        ],
+        "length_mm": 0.047
+      },
+      {
+        "start": [
+          28.5,
+          47.525
+        ],
+        "length_mm": 0.5
+      },
+      {
+        "start": [
+          26.183,
+          47.617
+        ],
+        "length_mm": 0.519
+      }
+    ],
+    "unexpected_layers": [
+      "In3.Cu"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "board_sha256": "adb08066a8bc7982ceee277d8538a2765d2f3d4b154dd6c9f159d9917c44f436",
+  "kicad": "10.0.8",
+  "pcb_width_height_mm": [
+    84.0,
+    92.0
+  ],
+  "pcb_nominal_thickness_mm": 1.6,
+  "mounting_holes_x_y_diameter_mm": {
+    "H1": [
+      12.1,
+      4.4,
+      3.2
+    ],
+    "H2": [
+      80.4,
+      4.53,
+      3.2
+    ],
+    "H3": [
+      80.0,
+      88.0,
+      3.2
+    ],
+    "H4": [
+      34.47,
+      88.0,
+      3.2
+    ]
+  },
+  "reference_labels": [
+    "C1",
+    "F1",
+    "J1",
+    "J10",
+    "J2",
+    "J20",
+    "J21",
+    "J30",
+    "J32",
+    "J35",
+    "J40",
+    "J41",
+    "K1",
+    "K2",
+    "L1",
+    "R1",
+    "RV1",
+    "U1",
+    "U2",
+    "U21",
+    "U22",
+    "U3",
+    "U33"
+  ],
+  "assembled_width_height_depth_mm": [
+    84.0,
+    92.45,
+    27.68
+  ],
+  "glb_y_up_bounds_mm": [
+    [
+      11.0,
+      -4.085,
+      7.55
+    ],
+    [
+      95.0,
+      23.595,
+      100.0
+    ]
+  ],
+  "rear_projection_mm": 4.085,
+  "front_from_pcb_underside_mm": 23.595,
+  "rear_model": "Crystal_SMD_HC49-SD_38",
+  "front_model": "TMOV14-inline-envelope (Shell)",
+  "scope": "Nominal component models and PCB only. Allow room for actual part tolerances, standoffs, solder and lead tails, mated connectors, wiring, the protective enclosure and door movement.",
+  "images_px": {
+    "iso.png": [
+      1880,
+      1824
+    ],
+    "front.png": [
+      1848,
+      1904
+    ],
+    "pcb.png": [
+      1900,
+      2081
+    ]
+  },
+  "sha256": {
+    "iso.png": "c1ad84e7c2dfd414a4e17974f6c388270ed21a331401973d5f77827c7a21ea2a",
+    "front.png": "248959fa8d3182b6843715bac96177c42443a58c5e1f931f750c7607ca0d8fac",
+    "pcb.png": "8ff0a447284f4720ade8b780c7b060df9c4be1106c46b12fcc65b1ecd8fbdb87",
+    "top.svg": "01660dcae75c16f1d4bafa5e44eabb550d5e7ea214e6cfbbfc3c13beeba2dff6",
+    "main.glb": "d76a0b445751ca599b43b90290ea91dbf1c17cae0008234345a25a3d380b3596"
+  }
+}

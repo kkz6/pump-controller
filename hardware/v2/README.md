@@ -1,4 +1,20 @@
-# Pump controller V2.1
+# Pump controller V2.2
+
+The **84 × 92 mm** main board saves 5 mm in width and 5.5 mm in height compared with V2.1. That saves **10.9% of V2.1 board area** and **34.8% of the printed R4 board area**. The OLED and five buttons stay on the separate 60 × 45 mm door panel.
+
+- [KiCad project](compact-main/pump-direct.kicad_pro) · [Board](compact-main/pump-direct.kicad_pcb) · [Schematic](compact-main/pump-direct.kicad_sch) · [Door PCB](panel/pump-panel-rev-f.kicad_pcb)
+- [Compare V2.2, V2.1 and the panel](../../docs/3d/v2/compact/index.html) · [PCB drawing](../../docs/3d/v2/compact/pcb.png) · [Assembled board](../../docs/3d/v2/compact/iso.png) · [GLB](../../docs/3d/v2/compact/main.glb)
+- [Fold-up model and mounting template](../../output/pdf/v22-fit-check.pdf) · [KiCad checks and measured clearances](../../verification/compact-v2/compact/README.md)
+
+The [KK Circuits signature](../../docs/3d/v2/compact/kk-circuits.png) sits between J35 and H3 on the front silkscreen. The KiCad group `KK Circuits` includes editable `REV 2.2` text. The [vector artwork](../../docs/3d/v2/compact/kk-circuits.svg) keeps the revision separate for later boards.
+
+The tank terminal faces up. The inlet, USB-C and panel connections face right. Both relay terminal blocks face down. J41 now sits beside the USB circuitry. Both Omron relays, their six contact paths, the RECOM supply and all 242 footprints remain. Use the same six-layer, 1.6 mm stack with 1 oz outer copper. The R4 manufacturing files apply only to R4. V2.2 needs its own fabrication and placement files after engineering review.
+
+The nominal assembly measures **84 × 92.45 × 27.68 mm**. Depth is unchanged. The fold-up template rounds up to 84 × 93 × 30 mm before supports, leads, housing and cables. Print at 100% and check the 50 mm scale. Verify the new mounting pattern, especially H2 beside USB-C, and the closed-door clearance on the actual isolated starter. Test the starter load and temperature rise before field use.
+
+The [component consolidation study](../../docs/v2-integration-study.md) compares two future layouts with the signed board. Both alternatives are exploratory.
+
+## Previous V2.1 layout
 
 The routed main board measures **89 × 97.5 mm**. It uses **10.9% less area than V2** and **26.8% less than R4**. The 60 × 45 mm door panel still carries the display and five buttons. Use the V2.1 files together. The earlier 91 × 107 mm board remains available below.
 
@@ -6,13 +22,13 @@ The routed main board measures **89 × 97.5 mm**. It uses **10.9% less area than
 - [Compare boards in 3D](../../docs/3d/v2/slim/index.html) · [Top copper](../../docs/3d/v2/slim/pcb.png) · [Assembled board](../../docs/3d/v2/slim/iso.png) · [3D model](../../docs/3d/v2/slim/main.glb)
 - [Fold-up model and mounting template](../../docs/3d/v2/slim/fit-check.pdf) · [KiCad checks and measured clearances](../../verification/compact-v2/slim/README.md)
 
-## What moved
+### What moved in V2.1
 
 J20 faces the top edge for the tank wiring. J21 moved next to the inlet circuit on the right, below USB-C and the door-panel connector. Both relay terminal blocks face the bottom edge. J41 turned 90° and its rear labels identify the three pins. The driver and flyback components sit closer to the relay coils. Both contact banks moved as complete units to preserve the R4 power paths.
 
 All 242 footprints, electrical pad assignments and assembly sides are unchanged. The relays, terminal blocks, isolated module, layer count and copper specification described below apply to both compact revisions. The new placement changes the mounting pattern and component rotations, including an 80° orientation for crystal Y1. Generate placement files and fabrication data from the same checked board for any future build. Existing R4 production files still describe R4.
 
-## Cabinet fit
+### V2.1 cabinet fit
 
 The tank connector extends about 0.5 mm beyond the top edge. The modeled assembly is about **89 × 98 × 27.7 mm** before supports, plugs, wiring and enclosure walls. Keeping the existing parts leaves the depth unchanged. The paper mockup rounds depth up to 28 mm and uses that full depth over the whole board. Print both A4 pages at **100%** and measure the 50 mm scale. Check the door sweep and cable access with the starter isolated and made safe by a qualified electrician.
 

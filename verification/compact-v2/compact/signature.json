@@ -1,0 +1,31 @@
+{
+  "board_sha256": "adb08066a8bc7982ceee277d8538a2765d2f3d4b154dd6c9f159d9917c44f436",
+  "previous_pcb_sha256": "bd58fc1daf42280496a11f3fb7b3a43f4ba2a8cf1c1e433dcce1decf7131fa8e",
+  "group": "KK Circuits",
+  "revision": "REV 2.2",
+  "layer": "F.SilkS",
+  "object_count": 8,
+  "scope": "Removing the eight new front legend objects and their group reproduces the previous PCB byte for byte.",
+  "plot_comparison": "KiCad 10.0.8. Generated Gerbers with solder mask subtracted from legends, plus the Excellon drill file. Compared all outputs after stripping creation timestamps. The job metadata was compared as JSON.",
+  "changed_files": [
+    "pump-direct-F_Silkscreen.gbr"
+  ],
+  "previous_front_legend_sha256": "c392d13dd7188581645c24e3cd6abaa457e2d51ace6c24f97934a3e61038ac12",
+  "normalized_sha256": {
+    "pump-direct-B_Cu.gbr": "8d08a6da057334f0b337fa4e942189ee578770cdce311b01c51f4a0f4488128b",
+    "pump-direct-B_Mask.gbr": "af5c17b19325f97448fb9c63c1a15f80325f81bcb24ff679ac19cbd8dc5cca6c",
+    "pump-direct-B_Paste.gbr": "6c2a6b60cef72a6ae51f5d1a17bea10f35f87fe1327b2a373b73d98583bae7c8",
+    "pump-direct-B_Silkscreen.gbr": "60320d8a19e855f1bc3871ac11c2ebd3575c9fd0428b42ab7ec5712d0266b05b",
+    "pump-direct-Edge_Cuts.gbr": "e3232e5262e4d1ba3de5e3bc33f7476ac12c730753dd42d3f04fd891b63bfd16",
+    "pump-direct-F_Cu.gbr": "d3deea1a6d2016a8925ee587a38d5fa1f7fe1376aec66f35e913acd9ea4f6622",
+    "pump-direct-F_Mask.gbr": "affd02fada0a60afe1f3e5f44ab208582f1b8b802801c0110755a9108abd980c",
+    "pump-direct-F_Paste.gbr": "a893021fb88c23b021a2600b7d3c258269b6bc2b42d76103ee28f15564ba8eed",
+    "pump-direct-F_Silkscreen.gbr": "6babeee53d603069642ed31f5ae00e0f204492b8936c8d0fb2887afc62ce1772",
+    "pump-direct-In1_Cu.gbr": "ac6331c54fd1afa73b1cf8c761f7ce781b336f0df03545507b0cdcb7c9c7c411",
+    "pump-direct-In2_Cu.gbr": "af0ca562b890c590012f8b050964ad75f75c088b5d53dad085da2e1eba744a23",
+    "pump-direct-In3_Cu.gbr": "0960ac799250d139845fe05f3f0bdd4d5be220e0b3679cd5edbd72a0a249d8d8",
+    "pump-direct-In4_Cu.gbr": "1ecb6f2b6cc1e0531533c96ee2b9a3119a1045622eb384b20d6d0f7d9ca5c142",
+    "pump-direct-job.gbrjob": "71dda1c143ed34a1da6ce97999a7bff67b42aff0dcd4c25bf9fe54046e4d7a24",
+    "pump-direct.drl": "b16d779c84e1275298cd641dc1e2f1bb229085a3714fde2ef38c2bd12599fc31"
+  }
+}

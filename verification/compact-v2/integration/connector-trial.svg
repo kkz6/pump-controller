@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="648" viewBox="0 0 1260 648" font-family="Helvetica, Arial, sans-serif">
+<title>How probe electronics affect space beside J32</title>
+<rect x="0.000" y="0.000" width="1260.000" height="648.000" fill="#f4f7f6" stroke="none" stroke-width="1" />
+<text x="36.00" y="32.00" font-size="13" fill="#096a60" text-anchor="start" font-weight="700" >KK CIRCUITS   /   PUMP CONTROLLER     •     MAIN BOARD RESEARCH</text>
+<text x="36.00" y="73.00" font-size="33" fill="#112f3d" text-anchor="start" font-weight="700" >Can the panel connector move 2 mm inward?</text>
+<text x="36.00" y="103.00" font-size="17" fill="#4a6470" text-anchor="start" font-weight="400" >Front face near the right edge at a common scale. Each rectangle reserves space for a component and its assembly clearance.</text>
+<text x="36.00" y="148.00" font-size="19" fill="#112f3d" text-anchor="start" font-weight="700" >V2.2 as routed</text>
+<text x="36.00" y="173.00" font-size="15" fill="#4a6470" text-anchor="start" font-weight="400" >Current position of J32</text>
+<rect x="36.000" y="187.000" width="380.000" height="316.000" fill="#fff" stroke="#b0c1c0" stroke-width="1" />
+<clipPath id="clip0"><rect x="36" y="187" width="380" height="316"/></clipPath><g clip-path="url(#clip0)">
+<rect x="378.000" y="187.000" width="24.000" height="316.000" fill="#f7e2d5" stroke="none" stroke-width="1" />
+<rect x="284.150" y="317.550" width="35.300" height="17.300" fill="#e78e50" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="301.80" y="329.60" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" >C121</text>
+<rect x="90.350" y="316.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="180.350" y="454.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="279.950" y="262.350" width="35.300" height="17.300" fill="#e78e50" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="297.60" y="274.40" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" >R133</text>
+<rect x="22.310" y="236.550" width="40.580" height="23.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="108.350" y="352.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="361.550" y="502.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="279.110" y="235.950" width="35.300" height="17.300" fill="#e78e50" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="296.76" y="248.00" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" >C125</text>
+<rect x="93.350" y="271.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="186.350" y="406.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="-25.690" y="68.910" width="155.780" height="164.180" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="24.350" y="358.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="159.350" y="433.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="270.350" y="358.710" width="23.300" height="40.580" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="282.00" y="382.40" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" transform="rotate(-90 282.0 379.0)">C108</text>
+<rect x="186.350" y="430.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="223.310" y="149.310" width="57.380" height="39.380" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="165.350" y="391.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="297.350" y="475.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="66.350" y="364.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="21.410" y="264.510" width="54.980" height="38.180" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="321.710" y="214.350" width="76.580" height="233.300" fill="#285a9d" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="360.00" y="336.10" font-size="15" fill="white" text-anchor="middle" font-weight="700" transform="rotate(-90 360.0 331.0)">J32</text>
+<rect x="289.430" y="129.270" width="103.220" height="72.860" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="164.750" y="503.550" width="54.500" height="26.900" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="193.070" y="195.150" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="263.870" y="285.750" width="54.500" height="26.900" fill="#e78e50" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="291.12" y="302.60" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" >R116</text>
+<rect x="256.850" y="315.210" width="23.300" height="40.580" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="320.750" y="502.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="117.350" y="271.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="88.910" y="241.710" width="38.180" height="22.580" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="226.430" y="194.670" width="57.380" height="39.380" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="255.12" y="217.76" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" >SW61</text>
+<rect x="226.910" y="406.110" width="92.180" height="65.780" fill="#096a60" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="273.00" y="443.08" font-size="12" fill="white" text-anchor="middle" font-weight="700" >U21</text>
+<rect x="160.550" y="346.110" width="74.900" height="41.780" fill="#096a60" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="198.00" y="371.08" font-size="12" fill="white" text-anchor="middle" font-weight="700" >U22</text>
+<rect x="298.550" y="368.790" width="17.300" height="35.300" fill="#93cbc1" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="307.20" y="389.84" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" transform="rotate(-90 307.20000000000005 386.44)">C103</text>
+<rect x="237.650" y="340.050" width="17.300" height="35.300" fill="#93cbc1" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="246.30" y="361.10" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" transform="rotate(-90 246.29999999999998 357.70000000000005)">C104</text>
+<rect x="159.350" y="277.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="138.350" y="316.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="186.350" y="478.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<path d="M378.0 187v316" stroke="#a2481e" stroke-width="1.2" stroke-dasharray="6 5"/></g>
+<text x="36.00" y="533.00" font-size="17" fill="#112f3d" text-anchor="start" font-weight="700" >6 obstacles to a 2 mm shift</text>
+<text x="36.00" y="556.00" font-size="15" fill="#4a6470" text-anchor="start" font-weight="400" >The orange strip is the target space.</text>
+<text x="440.00" y="148.00" font-size="19" fill="#112f3d" text-anchor="start" font-weight="700" >Smaller versions of the same ICs</text>
+<text x="440.00" y="173.00" font-size="15" fill="#4a6470" text-anchor="start" font-weight="400" >J32 shifted left by 2 mm</text>
+<rect x="440.000" y="187.000" width="380.000" height="316.000" fill="#fff" stroke="#b0c1c0" stroke-width="1" />
+<clipPath id="clip1"><rect x="440" y="187" width="380" height="316"/></clipPath><g clip-path="url(#clip1)">
+<rect x="782.000" y="187.000" width="24.000" height="316.000" fill="#f7e2d5" stroke="none" stroke-width="1" />
+<rect x="664.150" y="293.550" width="35.300" height="17.300" fill="#e78e50" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="681.80" y="305.60" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" >C121</text>
+<rect x="494.350" y="316.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="584.350" y="454.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="662.950" y="274.350" width="35.300" height="17.300" fill="#e78e50" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="680.60" y="286.40" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" >R133</text>
+<rect x="426.310" y="236.550" width="40.580" height="23.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="512.350" y="352.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="765.550" y="502.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="680.110" y="235.950" width="17.300" height="35.300" fill="#e78e50" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="688.76" y="257.00" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" transform="rotate(-90 688.76 253.60000000000002)">C125</text>
+<rect x="497.350" y="271.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="590.350" y="406.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="378.310" y="68.910" width="155.780" height="164.180" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="428.350" y="358.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="563.350" y="433.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="674.350" y="358.710" width="23.300" height="40.580" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="686.00" y="382.40" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" transform="rotate(-90 686.0 379.0)">C108</text>
+<rect x="590.350" y="430.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="627.310" y="149.310" width="57.380" height="39.380" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="569.350" y="391.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="701.350" y="475.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="470.350" y="364.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="425.410" y="264.510" width="54.980" height="38.180" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="701.710" y="214.350" width="76.580" height="233.300" fill="#285a9d" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="740.00" y="336.10" font-size="15" fill="white" text-anchor="middle" font-weight="700" transform="rotate(-90 740.0 331.0)">J32</text>
+<rect x="693.430" y="129.270" width="103.220" height="72.860" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="568.750" y="503.550" width="54.500" height="26.900" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="597.070" y="195.150" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="633.670" y="256.950" width="26.900" height="54.500" fill="#e78e50" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="647.12" y="287.60" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" transform="rotate(-90 647.12 284.19999999999993)">R116</text>
+<rect x="660.850" y="315.210" width="23.300" height="40.580" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="724.750" y="502.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="521.350" y="271.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="492.910" y="241.710" width="38.180" height="22.580" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="630.430" y="194.670" width="57.380" height="39.380" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="659.12" y="217.76" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" >SW61</text>
+<rect x="645.850" y="416.250" width="37.100" height="45.500" fill="#096a60" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="664.40" y="443.08" font-size="12" fill="white" text-anchor="middle" font-weight="700" transform="rotate(-90 664.4 439.0)">U21</text>
+<rect x="583.150" y="349.650" width="37.700" height="34.700" fill="#096a60" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="602.00" y="371.08" font-size="12" fill="white" text-anchor="middle" font-weight="700" >U22</text>
+<rect x="654.550" y="377.790" width="17.300" height="35.300" fill="#93cbc1" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="663.20" y="398.84" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" transform="rotate(-90 663.2 395.44)">C103</text>
+<rect x="641.650" y="340.050" width="17.300" height="35.300" fill="#93cbc1" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="650.30" y="361.10" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" transform="rotate(-90 650.3 357.70000000000005)">C104</text>
+<rect x="563.350" y="277.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="542.350" y="316.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="590.350" y="478.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<path d="M782.0 187v316" stroke="#a2481e" stroke-width="1.2" stroke-dasharray="6 5"/></g>
+<text x="440.00" y="533.00" font-size="17" fill="#112f3d" text-anchor="start" font-weight="700" >5 nearby parts repositioned</text>
+<text x="440.00" y="556.00" font-size="15" fill="#4a6470" text-anchor="start" font-weight="400" >Same component count.</text>
+<text x="844.00" y="148.00" font-size="19" fill="#112f3d" text-anchor="start" font-weight="700" >One ADC with channel selection</text>
+<text x="844.00" y="173.00" font-size="15" fill="#4a6470" text-anchor="start" font-weight="400" >J32 shifted left by 2 mm</text>
+<rect x="844.000" y="187.000" width="380.000" height="316.000" fill="#fff" stroke="#b0c1c0" stroke-width="1" />
+<clipPath id="clip2"><rect x="844" y="187" width="380" height="316"/></clipPath><g clip-path="url(#clip2)">
+<rect x="1186.000" y="187.000" width="24.000" height="316.000" fill="#f7e2d5" stroke="none" stroke-width="1" />
+<rect x="1068.150" y="293.550" width="35.300" height="17.300" fill="#e78e50" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="1085.80" y="305.60" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" >C121</text>
+<rect x="898.350" y="316.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="988.350" y="454.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1066.950" y="274.350" width="35.300" height="17.300" fill="#e78e50" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="1084.60" y="286.40" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" >R133</text>
+<rect x="830.310" y="236.550" width="40.580" height="23.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="916.350" y="352.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1169.550" y="502.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1084.110" y="235.950" width="17.300" height="35.300" fill="#e78e50" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="1092.76" y="257.00" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" transform="rotate(-90 1092.76 253.60000000000002)">C125</text>
+<rect x="901.350" y="271.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="994.350" y="406.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="782.310" y="68.910" width="155.780" height="164.180" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="832.350" y="358.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="967.350" y="433.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1078.350" y="358.710" width="23.300" height="40.580" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="1090.00" y="382.40" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" transform="rotate(-90 1090.0 379.0)">C108</text>
+<rect x="994.350" y="430.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1031.310" y="149.310" width="57.380" height="39.380" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="973.350" y="391.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1105.350" y="475.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="874.350" y="364.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="829.410" y="264.510" width="54.980" height="38.180" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1105.710" y="214.350" width="76.580" height="233.300" fill="#285a9d" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="1144.00" y="336.10" font-size="15" fill="white" text-anchor="middle" font-weight="700" transform="rotate(-90 1144.0 331.0)">J32</text>
+<rect x="1097.430" y="129.270" width="103.220" height="72.860" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="972.750" y="503.550" width="54.500" height="26.900" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1001.070" y="195.150" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1037.670" y="256.950" width="26.900" height="54.500" fill="#e78e50" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="1051.12" y="287.60" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" transform="rotate(-90 1051.1200000000001 284.19999999999993)">R116</text>
+<rect x="1064.850" y="315.210" width="23.300" height="40.580" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1128.750" y="502.350" width="35.300" height="17.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="925.350" y="271.350" width="17.300" height="35.300" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="896.910" y="241.710" width="38.180" height="22.580" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1034.430" y="194.670" width="57.380" height="39.380" fill="#d6e0e2" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="1063.12" y="217.76" font-size="10" fill="#112f3d" text-anchor="middle" font-weight="700" >SW61</text>
+<rect x="1033.050" y="406.650" width="52.700" height="52.700" fill="#096a60" stroke="none" stroke-width="0" rx="1.7"/>
+<text x="1059.40" y="437.08" font-size="12" fill="white" text-anchor="middle" font-weight="700" >ADC</text>
+<rect x="1037.550" y="384.990" width="35.300" height="17.300" fill="#93cbc1" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1026.750" y="462.750" width="35.300" height="17.300" fill="#93cbc1" stroke="none" stroke-width="0" rx="1.7"/>
+<rect x="1065.990" y="462.750" width="35.300" height="17.300" fill="#93cbc1" stroke="none" stroke-width="0" rx="1.7"/>
+<path d="M1186.0 187v316" stroke="#a2481e" stroke-width="1.2" stroke-dasharray="6 5"/></g>
+<text x="844.00" y="533.00" font-size="17" fill="#112f3d" text-anchor="start" font-weight="700" >4 nearby parts repositioned</text>
+<text x="844.00" y="556.00" font-size="15" fill="#4a6470" text-anchor="start" font-weight="400" >Five fewer components estimated.</text>
+<rect x="36.000" y="580.000" width="1188.000" height="1.000" fill="#bccdc9" stroke="none" stroke-width="1" />
+<text x="36.00" y="607.00" font-size="15" fill="#112f3d" text-anchor="start" font-weight="400" >Green marks the ADC and selector. Orange parts need to move in both alternatives. Blue marks the door-panel connector.</text>
+<text x="36.00" y="630.00" font-size="15" fill="#4a6470" text-anchor="start" font-weight="400" >This is a local fit test. Both alternatives still need pad layout, routing, electrical verification and a cable-access check.</text>
+</svg>

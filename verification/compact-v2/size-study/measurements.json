@@ -1,0 +1,630 @@
+{
+  "date": "2026-12-15",
+  "status": "Exploratory only. Every smaller layout has open circuits. Do not fabricate.",
+  "kicad": "10.0.8",
+  "reference_commit": "8164342eeed0fe2a585944da22946a5018bb8fde",
+  "reference_V2_1": {
+    "hash": "01bc4fa90a176456d77d0303dc9bdb41050d500b390672ce0e298a538db48ff0",
+    "mm": [
+      89.0,
+      97.5
+    ],
+    "drc": {
+      "violations": 0,
+      "unconnected": 0,
+      "schematic_parity": 0,
+      "ignored_checks": [
+        {
+          "description": "Footprint has no courtyard defined",
+          "key": "missing_courtyard"
+        },
+        {
+          "description": "Track endpoint not centered on via",
+          "key": "track_not_centered_on_via"
+        },
+        {
+          "description": "Tuning profile track geometries",
+          "key": "tuning_profile_track_geometries"
+        },
+        {
+          "description": "Footprint doesn't match symbol's footprint filters",
+          "key": "footprint_filters_mismatch"
+        },
+        {
+          "description": "Footprint component type doesn't match footprint pads",
+          "key": "footprint_type_mismatch"
+        }
+      ]
+    },
+    "projected_gaps_mm": {
+      "SELV/LIVE": 8.3493,
+      "SELV/STARTER_FIELD": 8.1148,
+      "STARTER_FIELD/LIVE": 8.1148
+    }
+  },
+  "areas_mm2": {
+    "r4": 11850.0,
+    "v2": 9737.0,
+    "v2_1": 8677.5
+  },
+  "notes": [
+    "XY projections include copper on all layers. Placement and partial routing checks have different copper present.",
+    "A link joins two disconnected pad groups. KiCad can count other disconnected copper as well.",
+    "First pass diagnostics ran in temporary copies with creepage excluded. The original rules were used for both selected placement-only checks, which still have 499 unconnected items each.",
+    "The 80 x 96 routing test used the lower J41 placement. The combined 77.5 x 93 study moved it beside U3."
+  ],
+  "trials": {
+    "84x96": {
+      "board_mm": [
+        84.0,
+        96.0
+      ],
+      "area_mm2": 8064.0,
+      "saved_pct": {
+        "r4": 31.949,
+        "v2": 17.182,
+        "v2_1": 7.07
+      },
+      "changed_placements_vs_v21": 47,
+      "r4_contact_segments_matched": 24,
+      "stack_layers": 6,
+      "parts": {
+        "K1": "G5RL-1-E-HR DC5",
+        "K2": "G5RL-1-E-HR DC5",
+        "J30": "1711738",
+        "J35": "1711738",
+        "U1": "RACM06E-05SK/277"
+      },
+      "placement": {
+        "board_sha256": "d13f4a1e76ee27d0d5250941af6fdaa5693a32b50b524f782ac0f9d8dfb83d67",
+        "board_mm": [
+          84.0,
+          96.0
+        ],
+        "same_component_and_pad_inventory_as_r4": true,
+        "footprint_count": 242,
+        "pin1_marker_errors": [],
+        "marker_groups": 34,
+        "checked_cathode_bars": [
+          "D30",
+          "D31",
+          "D32",
+          "D35",
+          "D40",
+          "D41",
+          "D43",
+          "D44",
+          "D60",
+          "D61"
+        ],
+        "positive_mark": "C1",
+        "drill_centers_from_top_left_mm": {
+          "H1": [
+            12.1,
+            4.4
+          ],
+          "H2": [
+            80.4,
+            4.53
+          ],
+          "H3": [
+            80.0,
+            92.0
+          ],
+          "H4": [
+            32.5,
+            92.0
+          ]
+        }
+      },
+      "routing_pass": {
+        "sha256": "6b7fac02bb342000f0a0a02fec9711ba317a0aa0ff42167870bd85b279326fd0",
+        "r4_contact_geometry_matched": true,
+        "before_links": 135,
+        "before_nets": 64,
+        "after_links": 25,
+        "after_nets": 20,
+        "drc_unconnected": 25,
+        "geometry_diagnostics": {
+          "track_dangling": 61,
+          "via_dangling": 1
+        },
+        "projected_gaps_mm": {
+          "SELV/LIVE": 8.3493,
+          "SELV/STARTER_FIELD": 8.1148,
+          "STARTER_FIELD/LIVE": 8.1148
+        },
+        "remaining": {
+          "PROBE_L1_ADC": 3,
+          "+3V3": 2,
+          "GND": 1,
+          "PROBE_L1_SENSE": 1,
+          "STOP_RETURN": 1,
+          "PROBE_L3_ADC": 2,
+          "PROBE_TX_TANK": 1,
+          "MUX_A2": 1,
+          "CMD_ALLOWED": 1,
+          "USB_PROT_DP": 1,
+          "USB_VBUS": 1,
+          "USB_DP": 1,
+          "USB_DM": 1,
+          "PANEL_5V": 1,
+          "MAN_RETURN": 1,
+          "AUTO_RETURN": 1,
+          "START_N": 1,
+          "PROBE_L3_SENSE": 1,
+          "SAFE_CLEAR_N": 2,
+          "ARM_CLEAR_N": 1
+        }
+      }
+    },
+    "84x92": {
+      "board_mm": [
+        84.0,
+        92.0
+      ],
+      "area_mm2": 7728.0,
+      "saved_pct": {
+        "r4": 34.785,
+        "v2": 20.633,
+        "v2_1": 10.942
+      },
+      "changed_placements_vs_v21": 80,
+      "r4_contact_segments_matched": 24,
+      "stack_layers": 6,
+      "parts": {
+        "K1": "G5RL-1-E-HR DC5",
+        "K2": "G5RL-1-E-HR DC5",
+        "J30": "1711738",
+        "J35": "1711738",
+        "U1": "RACM06E-05SK/277"
+      },
+      "placement": {
+        "board_sha256": "268da91fdf2923a5d596d383243ab2bb0ec197f267cc98efc919953105278e13",
+        "board_mm": [
+          84.0,
+          92.0
+        ],
+        "same_component_and_pad_inventory_as_r4": true,
+        "footprint_count": 242,
+        "pin1_marker_errors": [],
+        "marker_groups": 34,
+        "checked_cathode_bars": [
+          "D30",
+          "D31",
+          "D32",
+          "D35",
+          "D40",
+          "D41",
+          "D43",
+          "D44",
+          "D60",
+          "D61"
+        ],
+        "positive_mark": "C1",
+        "drill_centers_from_top_left_mm": {
+          "H1": [
+            12.1,
+            4.4
+          ],
+          "H2": [
+            80.4,
+            4.53
+          ],
+          "H3": [
+            80.0,
+            88.0
+          ],
+          "H4": [
+            34.47,
+            88.0
+          ]
+        }
+      },
+      "pad_and_contact_gaps_mm": {
+        "SELV/LIVE": 8.6,
+        "SELV/STARTER_FIELD": 8.2346,
+        "STARTER_FIELD/LIVE": 8.1667
+      },
+      "placement_drc": {
+        "violations": 0,
+        "schematic_parity": 0,
+        "unconnected_items": 499
+      },
+      "routing_pass": {
+        "sha256": "c9dbd8b8021228f58ee49040e27131f0dd1972f378cc3a8ac2d04419b99b8105",
+        "r4_contact_geometry_matched": true,
+        "before_links": 197,
+        "before_nets": 95,
+        "after_links": 34,
+        "after_nets": 25,
+        "drc_unconnected": 34,
+        "geometry_diagnostics": {
+          "track_dangling": 87,
+          "via_dangling": 1,
+          "copper_sliver": 2
+        },
+        "projected_gaps_mm": {
+          "SELV/LIVE": 8.3493,
+          "SELV/STARTER_FIELD": 8.0082,
+          "STARTER_FIELD/LIVE": 8.1228
+        },
+        "remaining": {
+          "PROBE_L1_ADC": 3,
+          "+3V3": 3,
+          "GND": 3,
+          "PROBE_L1_SENSE": 1,
+          "PROBE_ICOM": 1,
+          "STOP_RETURN": 2,
+          "PROBE_L3_ADC": 1,
+          "MAINS_N": 1,
+          "PROBE_TX_TANK": 1,
+          "MUX_A2": 1,
+          "PROBE_INLET_CLAMP": 1,
+          "CMD_ALLOWED": 1,
+          "USB_PROT_DP": 1,
+          "USB_VBUS": 2,
+          "USB_CC1": 1,
+          "USB_DP": 1,
+          "USB_DM": 1,
+          "PANEL_5V": 1,
+          "MAN_RETURN": 1,
+          "START_N": 1,
+          "PROBE_L3_SENSE": 1,
+          "SAFE_CLEAR_N": 2,
+          "ARM_CLEAR_N": 1,
+          "M_MISO": 1,
+          "M_MOSI": 1
+        }
+      }
+    },
+    "84x91": {
+      "board_mm": [
+        84.0,
+        91.0
+      ],
+      "area_mm2": 7644.0,
+      "saved_pct": {
+        "r4": 35.494,
+        "v2": 21.495,
+        "v2_1": 11.91
+      },
+      "changed_placements_vs_v21": 90,
+      "r4_contact_segments_matched": 24,
+      "stack_layers": 6,
+      "parts": {
+        "K1": "G5RL-1-E-HR DC5",
+        "K2": "G5RL-1-E-HR DC5",
+        "J30": "1711738",
+        "J35": "1711738",
+        "U1": "RACM06E-05SK/277"
+      },
+      "placement": {
+        "board_sha256": "f4959cb855374d71bba55b62f32a09becdc896b2985ce6f5ef59a89704dd804f",
+        "board_mm": [
+          84.0,
+          91.0
+        ],
+        "same_component_and_pad_inventory_as_r4": true,
+        "footprint_count": 242,
+        "pin1_marker_errors": [],
+        "marker_groups": 34,
+        "checked_cathode_bars": [
+          "D30",
+          "D31",
+          "D32",
+          "D35",
+          "D40",
+          "D41",
+          "D43",
+          "D44",
+          "D60",
+          "D61"
+        ],
+        "positive_mark": "C1",
+        "drill_centers_from_top_left_mm": {
+          "H1": [
+            12.1,
+            4.4
+          ],
+          "H2": [
+            80.4,
+            4.53
+          ],
+          "H3": [
+            80.0,
+            87.0
+          ],
+          "H4": [
+            34.47,
+            87.0
+          ]
+        }
+      },
+      "pad_and_contact_gaps_mm": {
+        "SELV/LIVE": 8.6,
+        "SELV/STARTER_FIELD": 8.125,
+        "STARTER_FIELD/LIVE": 8.1144
+      }
+    },
+    "80x96": {
+      "board_mm": [
+        80.0,
+        96.0
+      ],
+      "area_mm2": 7680.0,
+      "saved_pct": {
+        "r4": 35.19,
+        "v2": 21.126,
+        "v2_1": 11.495
+      },
+      "changed_placements_vs_v21": 67,
+      "r4_contact_segments_matched": 24,
+      "stack_layers": 6,
+      "parts": {
+        "K1": "G5RL-1-E-HR DC5",
+        "K2": "G5RL-1-E-HR DC5",
+        "J30": "1711738",
+        "J35": "1711738",
+        "U1": "RACM06E-05SK/277"
+      },
+      "placement": {
+        "board_sha256": "dfb10f609508f17f89b2c4afa6a0387ec1902130b9f75e3a88410d0a5e68409c",
+        "board_mm": [
+          80.0,
+          96.0
+        ],
+        "same_component_and_pad_inventory_as_r4": true,
+        "footprint_count": 242,
+        "pin1_marker_errors": [],
+        "marker_groups": 34,
+        "checked_cathode_bars": [
+          "D30",
+          "D31",
+          "D32",
+          "D35",
+          "D40",
+          "D41",
+          "D43",
+          "D44",
+          "D60",
+          "D61"
+        ],
+        "positive_mark": "C1",
+        "drill_centers_from_top_left_mm": {
+          "H1": [
+            12.1,
+            4.4
+          ],
+          "H2": [
+            76.4,
+            4.53
+          ],
+          "H3": [
+            76.0,
+            92.0
+          ],
+          "H4": [
+            32.5,
+            92.0
+          ]
+        }
+      },
+      "pad_and_contact_gaps_mm": {
+        "SELV/LIVE": 8.6,
+        "SELV/STARTER_FIELD": 8.5763,
+        "STARTER_FIELD/LIVE": 8.2627
+      },
+      "routing_pass": {
+        "sha256": "00567b6664d1700ad832d55a6ab6a920682d2828ec6711efdc0341b64fb73af7",
+        "r4_contact_geometry_matched": true,
+        "before_links": 197,
+        "before_nets": 86,
+        "after_links": 61,
+        "after_nets": 39,
+        "drc_unconnected": 63,
+        "geometry_diagnostics": {
+          "track_dangling": 88,
+          "via_dangling": 2,
+          "copper_sliver": 1
+        },
+        "projected_gaps_mm": {
+          "SELV/LIVE": 8.3493,
+          "SELV/STARTER_FIELD": 8.0344,
+          "STARTER_FIELD/LIVE": 8.1148
+        },
+        "remaining": {
+          "PROBE_L1_ADC": 3,
+          "PROBE_BIAS": 3,
+          "+3V3": 1,
+          "METER_CS": 1,
+          "GND": 5,
+          "I2C_SCL": 2,
+          "+5V": 1,
+          "PROBE_ICOM": 1,
+          "BOOT": 2,
+          "STOP_RETURN": 2,
+          "PROBE_L2_SENSE": 2,
+          "PROBE_L3_ADC": 3,
+          "+5V_CMD": 3,
+          "I2C_SDA": 1,
+          "PROBE_TX_TANK": 1,
+          "MUX_A1": 1,
+          "MUX_A2": 2,
+          "MCU_EN": 2,
+          "MUX_A0": 2,
+          "METER_MOSI": 1,
+          "PROBE_INLET_MID": 1,
+          "SPARE_B6": 1,
+          "PROBE_TCOM_CLAMP": 2,
+          "PROBE_L2_ADC": 2,
+          "PROBE_L4_ADC": 1,
+          "PROBE_TX_INLET": 1,
+          "PROBE_INLET_ADC": 1,
+          "USB_CONN_DM": 1,
+          "SPARE_B7": 1,
+          "USB_DP": 1,
+          "USB_DM": 1,
+          "PROBE_ADC_RDY": 1,
+          "PANEL_5V": 1,
+          "START_N": 1,
+          "RESET_N": 1,
+          "PROBE_L3_SENSE": 1,
+          "SAFE_CLEAR_N": 1,
+          "ARM_CLEAR_N": 1,
+          "PROBE_INLET_SENSE": 2
+        }
+      }
+    },
+    "77.5x93": {
+      "board_mm": [
+        77.5,
+        93.0
+      ],
+      "area_mm2": 7207.5,
+      "saved_pct": {
+        "r4": 39.177,
+        "v2": 25.978,
+        "v2_1": 16.94
+      },
+      "changed_placements_vs_v21": 118,
+      "r4_contact_segments_matched": 24,
+      "stack_layers": 6,
+      "parts": {
+        "K1": "G5RL-1-E-HR DC5",
+        "K2": "G5RL-1-E-HR DC5",
+        "J30": "1711738",
+        "J35": "1711738",
+        "U1": "RACM06E-05SK/277"
+      },
+      "placement": {
+        "board_sha256": "0ebe0a1f282a986550f4bdbe38413af4cfd364ff24539fd1349ad421fb1f0a09",
+        "board_mm": [
+          77.5,
+          93.0
+        ],
+        "same_component_and_pad_inventory_as_r4": true,
+        "footprint_count": 242,
+        "pin1_marker_errors": [],
+        "marker_groups": 34,
+        "checked_cathode_bars": [
+          "D30",
+          "D31",
+          "D32",
+          "D35",
+          "D40",
+          "D41",
+          "D43",
+          "D44",
+          "D60",
+          "D61"
+        ],
+        "positive_mark": "C1",
+        "drill_centers_from_top_left_mm": {
+          "H1": [
+            9.6,
+            4.4
+          ],
+          "H2": [
+            73.9,
+            4.53
+          ],
+          "H3": [
+            73.5,
+            89.0
+          ],
+          "H4": [
+            31.97,
+            89.0
+          ]
+        }
+      },
+      "pad_and_contact_gaps_mm": {
+        "SELV/LIVE": 8.6,
+        "SELV/STARTER_FIELD": 8.1812,
+        "STARTER_FIELD/LIVE": 8.1098
+      },
+      "placement_drc": {
+        "violations": 0,
+        "schematic_parity": 0,
+        "unconnected_items": 499
+      },
+      "routing_pass": {
+        "sha256": "6a8809d56ccadce4b2b382507889063686c84bc76ddf390637aeda8fa689c0fd",
+        "r4_contact_geometry_matched": true,
+        "before_links": 315,
+        "before_nets": 124,
+        "after_links": 80,
+        "after_nets": 55,
+        "drc_unconnected": 80,
+        "geometry_diagnostics": {
+          "track_dangling": 146,
+          "via_dangling": 1,
+          "copper_sliver": 1
+        },
+        "projected_gaps_mm": {
+          "SELV/LIVE": 8.34,
+          "SELV/STARTER_FIELD": 8.1228,
+          "STARTER_FIELD/LIVE": 8.1098
+        },
+        "remaining": {
+          "PROBE_L1_ADC": 2,
+          "PROBE_BIAS": 3,
+          "+3V3": 5,
+          "METER_CS": 2,
+          "GND": 3,
+          "I2C_SCL": 1,
+          "+5V": 1,
+          "PROBE_ICOM": 1,
+          "PROBE_TX_SET": 1,
+          "BOOT": 3,
+          "STOP_RETURN": 2,
+          "PROBE_L2_SENSE": 1,
+          "PROBE_L3_ADC": 1,
+          "MAINS_N": 1,
+          "+5V_CMD": 2,
+          "I2C_SDA": 1,
+          "L_PROTECTED": 1,
+          "PROBE_TX_TANK": 1,
+          "MUX_A1": 1,
+          "MUX_A2": 2,
+          "MCU_EN": 2,
+          "MUX_A0": 2,
+          "METER_SCLK": 1,
+          "METER_MOSI": 1,
+          "METER_MISO": 1,
+          "STRAP_GPIO8": 1,
+          "HEARTBEAT": 1,
+          "UART_TX": 1,
+          "M_REF": 1,
+          "PROBE_INLET_MID": 1,
+          "PROBE_TCOM_CLAMP": 1,
+          "PROBE_L2_ADC": 1,
+          "PROBE_L4_ADC": 2,
+          "PROBE_TX_INLET": 1,
+          "PROBE_INLET_ADC": 2,
+          "M_VP": 3,
+          "PROBE_INLET_CLAMP": 2,
+          "CMD_ALLOWED": 2,
+          "USB_CONN_DM": 1,
+          "USB_RX_IND": 1,
+          "RESET_FILTER": 2,
+          "SPARE_B7": 1,
+          "USB_DM": 1,
+          "PROBE_ADC_RDY": 1,
+          "PANEL_5V": 1,
+          "MAN_RETURN": 1,
+          "START_N": 1,
+          "RESET_N": 1,
+          "PROBE_TCOM_MID": 1,
+          "PROBE_L3_SENSE": 1,
+          "PROBE_L4": 1,
+          "SAFE_CLEAR_N": 1,
+          "ARM_CLEAR_N": 1,
+          "PROBE_INLET_SENSE": 2,
+          "PROBE_ICOM_MID": 1
+        }
+      }
+    }
+  }
+}
