@@ -1,0 +1,264 @@
+{
+  "USB_DM_MCU": {
+    "trace_length_mm": 2.219,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "USB_DP_MCU": {
+    "trace_length_mm": 2.219,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "USB_PROT_DP": {
+    "trace_length_mm": 10.767,
+    "sampled_unreferenced_mm": 1.694,
+    "sample_gaps": [
+      {
+        "start": [
+          87.8,
+          29.799
+        ],
+        "length_mm": 0.725
+      },
+      {
+        "start": [
+          87.234,
+          22.344
+        ],
+        "length_mm": 0.247
+      },
+      {
+        "start": [
+          87.779,
+          29.671
+        ],
+        "length_mm": 0.127
+      },
+      {
+        "start": [
+          87.728,
+          29.594
+        ],
+        "length_mm": 0.098
+      },
+      {
+        "start": [
+          87.679,
+          22.127
+        ],
+        "length_mm": 0.497
+      }
+    ],
+    "unexpected_layers": []
+  },
+  "USB_PROT_DM": {
+    "trace_length_mm": 2.548,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "USB_CONN_DM": {
+    "trace_length_mm": 4.75,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "USB_CONN_DP": {
+    "trace_length_mm": 5.395,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "BUCK_SW": {
+    "trace_length_mm": 2.145,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "USB_DP": {
+    "trace_length_mm": 20.156,
+    "sampled_unreferenced_mm": 1.051,
+    "sample_gaps": [
+      {
+        "start": [
+          78.407,
+          32.383
+        ],
+        "length_mm": 0.049
+      },
+      {
+        "start": [
+          78.442,
+          32.312
+        ],
+        "length_mm": 0.099
+      },
+      {
+        "start": [
+          77.918,
+          33.047
+        ],
+        "length_mm": 0.594
+      },
+      {
+        "start": [
+          78.425,
+          32.347
+        ],
+        "length_mm": 0.035
+      },
+      {
+        "start": [
+          78.32,
+          32.627
+        ],
+        "length_mm": 0.105
+      },
+      {
+        "start": [
+          78.338,
+          32.523
+        ],
+        "length_mm": 0.049
+      },
+      {
+        "start": [
+          78.39,
+          32.417
+        ],
+        "length_mm": 0.035
+      },
+      {
+        "start": [
+          78.373,
+          32.453
+        ],
+        "length_mm": 0.049
+      },
+      {
+        "start": [
+          78.355,
+          32.487
+        ],
+        "length_mm": 0.035
+      }
+    ],
+    "unexpected_layers": []
+  },
+  "USB_DM": {
+    "trace_length_mm": 14.487,
+    "sampled_unreferenced_mm": 2.352,
+    "sample_gaps": [
+      {
+        "start": [
+          87.091,
+          27.309
+        ],
+        "length_mm": 0.091
+      },
+      {
+        "start": [
+          87.3,
+          26.907
+        ],
+        "length_mm": 0.015
+      },
+      {
+        "start": [
+          86.767,
+          27.583
+        ],
+        "length_mm": 0.389
+      },
+      {
+        "start": [
+          79.368,
+          29.733
+        ],
+        "length_mm": 1.039
+      },
+      {
+        "start": [
+          84.04,
+          26.335
+        ],
+        "length_mm": 0.533
+      },
+      {
+        "start": [
+          87.3,
+          27.078
+        ],
+        "length_mm": 0.175
+      },
+      {
+        "start": [
+          79.325,
+          29.75
+        ],
+        "length_mm": 0.05
+      },
+      {
+        "start": [
+          87.3,
+          26.92
+        ],
+        "length_mm": 0.01
+      },
+      {
+        "start": [
+          87.05,
+          27.325
+        ],
+        "length_mm": 0.05
+      }
+    ],
+    "unexpected_layers": [
+      "In2.Cu"
+    ]
+  },
+  "M_XIN": {
+    "trace_length_mm": 15.024,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "M_XOUT": {
+    "trace_length_mm": 23.633,
+    "sampled_unreferenced_mm": 0,
+    "sample_gaps": [],
+    "unexpected_layers": []
+  },
+  "M_VINTA": {
+    "trace_length_mm": 4.968,
+    "sampled_unreferenced_mm": 1.066,
+    "sample_gaps": [
+      {
+        "start": [
+          28.5,
+          47.525
+        ],
+        "length_mm": 0.5
+      },
+      {
+        "start": [
+          26.183,
+          47.617
+        ],
+        "length_mm": 0.519
+      },
+      {
+        "start": [
+          28.517,
+          47.483
+        ],
+        "length_mm": 0.047
+      }
+    ],
+    "unexpected_layers": [
+      "In3.Cu"
+    ]
+  }
+}

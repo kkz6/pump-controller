@@ -2,6 +2,8 @@
 
 Current main-board revision: **DIRECT-R4-PROTOTYPE**. [PCB manufacturing review](verification/dfm-review-2026-11-24/R4/README.md) · [Matching JLC upload bundle](manufacturing/pump-controller-R4-JLC-upload.zip). Supplier placement approval and physical bring-up remain pending.
 
+**Compact V2.1 routed prototype** · [89 × 97.5 mm main board with door-mounted controls](hardware/v2/README.md) · [PCB and 3D comparison](docs/3d/v2/slim/index.html) · [A4 fit check](docs/3d/v2/slim/fit-check.pdf) · [Validation](verification/compact-v2/slim/README.md).
+
 For the current JLC replacement, use the [local-relay assembly variant](manufacturing/pump-controller-R4-local-relays-JLC-upload.zip): K1/K2 are fitted locally, while J30/J35 remain factory-assembled. The full R4 bundle above remains available for assembling the relays at JLC.
 
 A two-board prototype for an existing 1.5 HP, 220 V single-phase pump starter. The main board measures supply voltage, reads a current transformer and tank probes, and issues starter commands through two PCB-mounted high-inrush changeover relays. The door panel has a plug-in OLED, five operator buttons, an optional key selector and an external button connector. The existing starter switches the motor and capacitors.

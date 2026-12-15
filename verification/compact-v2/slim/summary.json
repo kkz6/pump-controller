@@ -1,0 +1,95 @@
+{
+  "revision": "V2.1 routed prototype",
+  "kicad": "10.0.8",
+  "board_sha256": "01bc4fa90a176456d77d0303dc9bdb41050d500b390672ce0e298a538db48ff0",
+  "board_mm": [
+    89.0,
+    97.5
+  ],
+  "area_mm2": {
+    "r4": 11850.0,
+    "v2": 9737.0,
+    "v2_1": 8677.5
+  },
+  "area_saved_vs_v2_pct": 10.88,
+  "area_saved_vs_r4_pct": 26.77,
+  "assembly_model_mm": {
+    "width": 89,
+    "length": 97.85,
+    "depth": 27.68,
+    "measured_from_pcb_underside_mm": [
+      -4.085,
+      23.595
+    ]
+  },
+  "main_full_DRC": {
+    "violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "ignored_checks": [
+      {
+        "description": "Footprint has no courtyard defined",
+        "key": "missing_courtyard"
+      },
+      {
+        "description": "Track endpoint not centered on via",
+        "key": "track_not_centered_on_via"
+      },
+      {
+        "description": "Tuning profile track geometries",
+        "key": "tuning_profile_track_geometries"
+      },
+      {
+        "description": "Footprint doesn't match symbol's footprint filters",
+        "key": "footprint_filters_mismatch"
+      },
+      {
+        "description": "Footprint component type doesn't match footprint pads",
+        "key": "footprint_type_mismatch"
+      }
+    ]
+  },
+  "schematic_ERC": {
+    "main": 0,
+    "panel": 0
+  },
+  "door_panel_full_DRC": {
+    "violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0
+  },
+  "same_components_and_pad_assignments_as_r4": true,
+  "footprints": 242,
+  "unchanged_electrical_source_files": 22,
+  "field_nets": 6,
+  "field_track_width_mm": 2.8,
+  "field_copper_geometry_matches_r4": true,
+  "domain_projection_mm": {
+    "SELV/LIVE": 8.3493,
+    "SELV/STARTER_FIELD": 8.1148,
+    "STARTER_FIELD/LIVE": 8.1148
+  },
+  "thermal_and_switching_tested": false,
+  "physical_cabinet_fit_tested": false,
+  "hashes": {
+    "docs/3d/v2/slim/fit-check.pdf": "8e6b0a9adc2a52941c8382c8ae8d870a76a133728344a95e50dd6615e02a9342",
+    "docs/3d/v2/slim/fit.svg": "071c459ab6b57362a719e92b3eea13d27d4611a3cdf268e4a44d63fc6ff8134d",
+    "docs/3d/v2/slim/front.png": "1c68705e672819da03955c58aef0008df99b7efd5f8386bcfacf75983ce377af",
+    "docs/3d/v2/slim/index.html": "8163ff0acc458ccbbed2b5310881c72bb037b9e6b4f6785de87aa56d2ba1d636",
+    "docs/3d/v2/slim/iso.png": "5b57afa2c3c7ca83d0d0e501826336cd9dd811404bab13edb41a129118049d22",
+    "docs/3d/v2/slim/main.glb": "41177f17f69069e0357d463e01d2b4546fb812a8257788d5689f9e155ff8b67c",
+    "docs/3d/v2/slim/pcb.png": "bdb04558b62ed6456b65c9782d2f29ed60d3f87c2b8554f308d87aab63d04177",
+    "docs/3d/v2/slim/top.svg": "e49811efc67ce4f631f19359543fe861f18a6238162e73679cd76812c1a9195b",
+    "hardware/v2/panel/pump-panel-rev-f.kicad_pcb": "447fb910eabbe8229325a4e1f2d429e936c31d8784a75c68e4c0988e4e63ec04",
+    "verification/compact-v2/slim/assembly.json": "f5e6dc6606ea9c969022df474078b3ad552fadcc392b0eb17066df4b4d6df6a4",
+    "verification/compact-v2/slim/inner-reference.json": "804b2991f5a5f2ccd0ae3260480303118f1cc106524ff06bf00f2515518b4276",
+    "verification/compact-v2/slim/main-drc.json": "39b6f1b8df5009d2099e0e15972c7ca76f0592d3f043774a959caa8760178aad",
+    "verification/compact-v2/slim/main-erc.json": "4c005b313c88ab02c4cc93b8edbb014a0e0fe0187ada3cd5d1fadb2408f61989",
+    "verification/compact-v2/slim/panel-drc.json": "ff9e1b5728e42c4af77099947dc919e2671e2e0b4b682c85008e7812439978ab",
+    "verification/compact-v2/slim/panel-erc.json": "6638d7902cf18bc6e865c89e03d9ed296f8b13852682e8927924dbdcb6232eb9",
+    "verification/compact-v2/slim/power.json": "9f468039ec3a77a5e3043e7ba87fb47934df90f1ef2de2953ffd33f6f9b7a3b5",
+    "verification/compact-v2/slim/return-paths.json": "ada4259a4f1c44d6875f542178d4efc91605c12194a65ca85a6448fe71ed24ca",
+    "verification/compact-v2/slim/size-comparison.json": "38bb490b243e185bac9697d6597c52ce364476844a89bed11e8a4367277f0349",
+    "verification/compact-v2/slim/spacing.json": "60e37d880097dfc292fc8af6e4781564df13878603d2e3bf999e39386aed171e"
+  }
+}

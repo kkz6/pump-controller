@@ -1,0 +1,77 @@
+{
+  "revision": "V2 routed prototype",
+  "kicad": "10.0.8",
+  "board_sha256": "71735fc289ea22c095855d6fc399f5086993965702714cc671afde071adccf86",
+  "board_mm": [
+    91.0,
+    107.0
+  ],
+  "areas_mm2": {
+    "R4": 11850,
+    "V2": 9737.0
+  },
+  "area_saving_percent": 17.8,
+  "main_full_DRC": {
+    "violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "ignored_checks": [
+      {
+        "description": "Footprint has no courtyard defined",
+        "key": "missing_courtyard"
+      },
+      {
+        "description": "Track endpoint not centered on via",
+        "key": "track_not_centered_on_via"
+      },
+      {
+        "description": "Tuning profile track geometries",
+        "key": "tuning_profile_track_geometries"
+      },
+      {
+        "description": "Footprint doesn't match symbol's footprint filters",
+        "key": "footprint_filters_mismatch"
+      },
+      {
+        "description": "Footprint component type doesn't match footprint pads",
+        "key": "footprint_type_mismatch"
+      }
+    ]
+  },
+  "schematic_ERC": {
+    "main": 0,
+    "panel": 0
+  },
+  "door_panel_full_DRC": {
+    "violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0
+  },
+  "unchanged_electrical_source_files": 22,
+  "footprints": 242,
+  "field_nets": 6,
+  "unchanged_field_routing_mm": 2.8,
+  "domain_projection_mm": {
+    "SELV/LIVE": 8.1151,
+    "SELV/STARTER_FIELD": 8.116,
+    "STARTER_FIELD/LIVE": 8.1168
+  },
+  "thermal_and_switching_tested": false,
+  "physical_cabinet_fit_tested": false,
+  "hashes": {
+    "top.svg": "9b38bcdffddc00f31d653a7e94861f748d8152aa24ed30e29dbfcca64a55d79e",
+    "pcb.png": "47a9f169c3544e9cea677973d2b76e3328ef60f182d1fcc7eb137ca596031973",
+    "main.glb": "742b5f990c354f78959be1848d8be931f921cfcbed0dd756fabb118639d65f6b",
+    "iso.png": "db980c0d2714192f8a2cf7ebc4885f21100dcf1ac4aeecccda1f45e6ed9333ec",
+    "fit.svg": "c50906f2451fd0e19f3adb571e45645ebcaab1905dc3dd586a326eb24a7e3568",
+    "size-comparison.json": "9d18f851bccb74895bf71c69ebc3c3bae22c1475f82b5f40128898a04763948a",
+    "return-paths.json": "2c07c68ac0245f1c676929c2ca1b1729724741ba12d8fefccb2a5adb2bf2c626",
+    "main-drc.json": "e48d36fd4b3638a2b37b4a7319698f61e1a53f06fafa286267a279482e79361b",
+    "panel-drc.json": "c01bd216581570e4a02f4fc914380ee691da5a3c10e43f36d2736237230ecd99",
+    "main-erc.json": "a4419a79bcdabdee84f367d11ff18ac2049327a73f7a395eb49da31557da96a9",
+    "panel-erc.json": "95e3c3bb2a8d24cfb260555d1179d088b7a12ceb853f1cb66b5cff4c562a6233",
+    "assembly.json": "1501e9fb9da781904f05d954fca906a73510137ccdda5a20089e2ba45d102dff",
+    "power.json": "15a54ed8a93651461aa1e56aa3b1c4222729e6d7ac619496f02b17c603caa127",
+    "spacing.json": "5e99ab7339fa5c6430d4a5f1b71b3e72f599e651fcc47d5ebb148583dc3ec820"
+  }
+}

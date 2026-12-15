@@ -1,0 +1,838 @@
+{
+  "r4": {
+    "board_sha256": "aa42bb44df6f596b3816f96efeb5fa558c9cb4cb15f2258c126ab0f74a67228f",
+    "selected_nets": {
+      "M_IAP": {
+        "branch_copper_mm": 24.523,
+        "vias": 3,
+        "pad_islands": [
+          [
+            "C53.1",
+            "R49.2",
+            "U10.5"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_DM_MCU": {
+        "branch_copper_mm": 2.219,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "R27.1",
+            "U3.17"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_DP_MCU": {
+        "branch_copper_mm": 2.219,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "R28.1",
+            "U3.18"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_REF": {
+        "branch_copper_mm": 13.225,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C44.1",
+            "C45.1",
+            "U10.13"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_VP": {
+        "branch_copper_mm": 18.552,
+        "vias": 3,
+        "pad_islands": [
+          [
+            "C51.1",
+            "R46.2",
+            "R47.1",
+            "U10.12"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_VINTD": {
+        "branch_copper_mm": 4.984,
+        "vias": 1,
+        "pad_islands": [
+          [
+            "C40.1",
+            "C41.1",
+            "U10.3"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_PROT_DP": {
+        "branch_copper_mm": 10.767,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "D42.1",
+            "U41.4"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_PROT_DM": {
+        "branch_copper_mm": 2.548,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "D42.3",
+            "U41.6"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_CONN_DM": {
+        "branch_copper_mm": 4.75,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "D42.4",
+            "J40.A7",
+            "J40.B7"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_CONN_DP": {
+        "branch_copper_mm": 5.395,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "D42.6",
+            "J40.A6",
+            "J40.B6"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "BUCK_SW": {
+        "branch_copper_mm": 2.145,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "L1.1",
+            "U2.7"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_DP": {
+        "branch_copper_mm": 20.156,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "R28.2",
+            "U41.2"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_DM": {
+        "branch_copper_mm": 17.344,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "R27.2",
+            "U41.8"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_XIN": {
+        "branch_copper_mm": 15.024,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "C49.1",
+            "U10.18",
+            "Y1.1"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_IAN": {
+        "branch_copper_mm": 27.187,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C54.1",
+            "R50.2",
+            "U10.6"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_VN": {
+        "branch_copper_mm": 14.222,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C52.1",
+            "R48.2",
+            "U10.11"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_XOUT": {
+        "branch_copper_mm": 23.633,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "C50.1",
+            "U10.19",
+            "Y1.2"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_VINTA": {
+        "branch_copper_mm": 9.921,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C42.1",
+            "C43.1",
+            "U10.15"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_CS": {
+        "branch_copper_mm": 39.994,
+        "vias": 4,
+        "pad_islands": [
+          [
+            "R41.2",
+            "U10.28",
+            "U11.12"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_MISO": {
+        "branch_copper_mm": 37.228,
+        "vias": 3,
+        "pad_islands": [
+          [
+            "U10.26",
+            "U11.11"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_MOSI": {
+        "branch_copper_mm": 39.576,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "U10.27",
+            "U11.13"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_SCLK": {
+        "branch_copper_mm": 40.159,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "U10.25",
+            "U11.14"
+          ]
+        ],
+        "orphan_objects": 0
+      }
+    },
+    "reference_samples_uncovered_mm": {
+      "USB_DM_MCU": 0,
+      "USB_DP_MCU": 0,
+      "USB_PROT_DP": 1.694,
+      "USB_PROT_DM": 0,
+      "USB_CONN_DM": 0,
+      "USB_CONN_DP": 0,
+      "BUCK_SW": 0,
+      "USB_DP": 1.051,
+      "USB_DM": 2.352,
+      "M_XIN": 0,
+      "M_XOUT": 0,
+      "M_VINTA": 1.066
+    },
+    "min_cross_layer_projection_mm": {},
+    "field_copper_geometry_matches_r4": true
+  },
+  "final91": {
+    "board_sha256": "71735fc289ea22c095855d6fc399f5086993965702714cc671afde071adccf86",
+    "selected_nets": {
+      "M_IAP": {
+        "branch_copper_mm": 24.523,
+        "vias": 3,
+        "pad_islands": [
+          [
+            "C53.1",
+            "R49.2",
+            "U10.5"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_DM_MCU": {
+        "branch_copper_mm": 2.219,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "R27.1",
+            "U3.17"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_DP_MCU": {
+        "branch_copper_mm": 2.219,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "R28.1",
+            "U3.18"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_REF": {
+        "branch_copper_mm": 13.225,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C44.1",
+            "C45.1",
+            "U10.13"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_VP": {
+        "branch_copper_mm": 18.552,
+        "vias": 3,
+        "pad_islands": [
+          [
+            "C51.1",
+            "R46.2",
+            "R47.1",
+            "U10.12"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_VINTD": {
+        "branch_copper_mm": 4.984,
+        "vias": 1,
+        "pad_islands": [
+          [
+            "C40.1",
+            "C41.1",
+            "U10.3"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_PROT_DP": {
+        "branch_copper_mm": 10.767,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "D42.1",
+            "U41.4"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_PROT_DM": {
+        "branch_copper_mm": 2.548,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "D42.3",
+            "U41.6"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_CONN_DM": {
+        "branch_copper_mm": 4.75,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "D42.4",
+            "J40.A7",
+            "J40.B7"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_CONN_DP": {
+        "branch_copper_mm": 5.395,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "D42.6",
+            "J40.A6",
+            "J40.B6"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "BUCK_SW": {
+        "branch_copper_mm": 2.145,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "L1.1",
+            "U2.7"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_DP": {
+        "branch_copper_mm": 20.156,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "R28.2",
+            "U41.2"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_DM": {
+        "branch_copper_mm": 17.344,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "R27.2",
+            "U41.8"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_XIN": {
+        "branch_copper_mm": 15.024,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "C49.1",
+            "U10.18",
+            "Y1.1"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_IAN": {
+        "branch_copper_mm": 27.187,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C54.1",
+            "R50.2",
+            "U10.6"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_VN": {
+        "branch_copper_mm": 14.222,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C52.1",
+            "R48.2",
+            "U10.11"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_XOUT": {
+        "branch_copper_mm": 23.633,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "C50.1",
+            "U10.19",
+            "Y1.2"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_VINTA": {
+        "branch_copper_mm": 9.921,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C42.1",
+            "C43.1",
+            "U10.15"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_CS": {
+        "branch_copper_mm": 44.874,
+        "vias": 5,
+        "pad_islands": [
+          [
+            "R41.2",
+            "U10.28",
+            "U11.12"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_MISO": {
+        "branch_copper_mm": 37.228,
+        "vias": 3,
+        "pad_islands": [
+          [
+            "U10.26",
+            "U11.11"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_MOSI": {
+        "branch_copper_mm": 40.242,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "U10.27",
+            "U11.13"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_SCLK": {
+        "branch_copper_mm": 40.78,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "U10.25",
+            "U11.14"
+          ]
+        ],
+        "orphan_objects": 0
+      }
+    },
+    "reference_samples_uncovered_mm": {
+      "USB_DM_MCU": 0,
+      "USB_DP_MCU": 0,
+      "USB_PROT_DP": 1.694,
+      "USB_PROT_DM": 0,
+      "USB_CONN_DM": 0,
+      "USB_CONN_DP": 0,
+      "BUCK_SW": 0,
+      "USB_DP": 1.051,
+      "USB_DM": 2.352,
+      "M_XIN": 0,
+      "M_XOUT": 0,
+      "M_VINTA": 1.066
+    },
+    "min_cross_layer_projection_mm": {
+      "SELV/LIVE": 8.1151,
+      "SELV/STARTER_FIELD": 8.116,
+      "STARTER_FIELD/LIVE": 8.1168
+    },
+    "field_copper_geometry_matches_r4": true
+  },
+  "closed88": {
+    "board_sha256": "596ab470afec25345c4e8e2a70d5d2a360f8770a6cc9e1de64fe0d5c06fcb962",
+    "selected_nets": {
+      "M_IAP": {
+        "branch_copper_mm": 29.784,
+        "vias": 5,
+        "pad_islands": [
+          [
+            "C53.1",
+            "R49.2",
+            "U10.5"
+          ]
+        ],
+        "orphan_objects": 3
+      },
+      "USB_DM_MCU": {
+        "branch_copper_mm": 2.219,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "R27.1",
+            "U3.17"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_DP_MCU": {
+        "branch_copper_mm": 2.219,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "R28.1",
+            "U3.18"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_REF": {
+        "branch_copper_mm": 32.157,
+        "vias": 3,
+        "pad_islands": [
+          [
+            "C44.1",
+            "C45.1",
+            "U10.13"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_VP": {
+        "branch_copper_mm": 75.982,
+        "vias": 4,
+        "pad_islands": [
+          [
+            "C51.1",
+            "R46.2",
+            "R47.1",
+            "U10.12"
+          ]
+        ],
+        "orphan_objects": 4
+      },
+      "M_VINTD": {
+        "branch_copper_mm": 18.366,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C40.1",
+            "C41.1",
+            "U10.3"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_PROT_DP": {
+        "branch_copper_mm": 10.767,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "D42.1",
+            "U41.4"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_PROT_DM": {
+        "branch_copper_mm": 2.548,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "D42.3",
+            "U41.6"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_CONN_DM": {
+        "branch_copper_mm": 4.75,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "D42.4",
+            "J40.A7",
+            "J40.B7"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_CONN_DP": {
+        "branch_copper_mm": 5.395,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "D42.6",
+            "J40.A6",
+            "J40.B6"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "BUCK_SW": {
+        "branch_copper_mm": 2.145,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "L1.1",
+            "U2.7"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_DP": {
+        "branch_copper_mm": 20.156,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "R28.2",
+            "U41.2"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "USB_DM": {
+        "branch_copper_mm": 17.344,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "R27.2",
+            "U41.8"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_XIN": {
+        "branch_copper_mm": 21.05,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C49.1",
+            "U10.18",
+            "Y1.1"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_IAN": {
+        "branch_copper_mm": 46.076,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C54.1",
+            "R50.2",
+            "U10.6"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_VN": {
+        "branch_copper_mm": 14.462,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C52.1",
+            "R48.2",
+            "U10.11"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_XOUT": {
+        "branch_copper_mm": 27.64,
+        "vias": 0,
+        "pad_islands": [
+          [
+            "C50.1",
+            "U10.19",
+            "Y1.2"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_VINTA": {
+        "branch_copper_mm": 9.921,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "C42.1",
+            "C43.1",
+            "U10.15"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_CS": {
+        "branch_copper_mm": 64.864,
+        "vias": 5,
+        "pad_islands": [
+          [
+            "R41.2",
+            "U10.28",
+            "U11.12"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_MISO": {
+        "branch_copper_mm": 44.137,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "U10.26",
+            "U11.11"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_MOSI": {
+        "branch_copper_mm": 51.237,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "U10.27",
+            "U11.13"
+          ]
+        ],
+        "orphan_objects": 0
+      },
+      "M_SCLK": {
+        "branch_copper_mm": 40.159,
+        "vias": 2,
+        "pad_islands": [
+          [
+            "U10.25",
+            "U11.14"
+          ]
+        ],
+        "orphan_objects": 0
+      }
+    },
+    "reference_samples_uncovered_mm": {
+      "USB_DM_MCU": 0,
+      "USB_DP_MCU": 0,
+      "USB_PROT_DP": 1.694,
+      "USB_PROT_DM": 0,
+      "USB_CONN_DM": 0,
+      "USB_CONN_DP": 0,
+      "BUCK_SW": 0,
+      "USB_DP": 1.051,
+      "USB_DM": 2.352,
+      "M_XIN": 1.704,
+      "M_XOUT": 2.918,
+      "M_VINTA": 1.066
+    },
+    "min_cross_layer_projection_mm": {
+      "SELV/LIVE": 8.1151,
+      "SELV/STARTER_FIELD": 8.116,
+      "STARTER_FIELD/LIVE": 8.1168
+    },
+    "field_copper_geometry_matches_r4": true
+  }
+}

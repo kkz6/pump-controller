@@ -1,0 +1,92 @@
+{
+  "board_sha256": "01bc4fa90a176456d77d0303dc9bdb41050d500b390672ce0e298a538db48ff0",
+  "screen": "All native copper layers projected into XY. Outer polygon approximation tolerance 0.001 mm. No measurement of vertical dielectric separation, 3-D component surfaces or creepage.",
+  "results": {
+    "SELV/LIVE": {
+      "minimum_projected_mm": 8.3493,
+      "baseline_rule_mm": 8,
+      "closest": [
+        [
+          "K1_LOW",
+          "PCB_TRACK",
+          "In4.Cu"
+        ],
+        [
+          "L_FUSED",
+          "PCB_TRACK",
+          "In3.Cu"
+        ]
+      ],
+      "points_mm": [
+        [
+          45.15,
+          45.373
+        ],
+        [
+          36.801,
+          45.373
+        ]
+      ],
+      "net_pairs_below_target_minus_0.01mm": 0,
+      "closest_below_target_examples": []
+    },
+    "SELV/STARTER_FIELD": {
+      "minimum_projected_mm": 8.1148,
+      "baseline_rule_mm": 8,
+      "closest": [
+        [
+          "GND",
+          "filled zone",
+          "In1.Cu"
+        ],
+        [
+          "CTRL_B_NC",
+          "PCB_TRACK",
+          "B.Cu"
+        ]
+      ],
+      "points_mm": [
+        [
+          81.029,
+          77.995
+        ],
+        [
+          73.329,
+          80.558
+        ]
+      ],
+      "net_pairs_below_target_minus_0.01mm": 0,
+      "closest_below_target_examples": []
+    },
+    "STARTER_FIELD/LIVE": {
+      "minimum_projected_mm": 8.1148,
+      "baseline_rule_mm": 8,
+      "closest": [
+        [
+          "CTRL_A_NC",
+          "PCB_TRACK",
+          "F.Cu"
+        ],
+        [
+          "M_GND",
+          "filled zone",
+          "In4.Cu"
+        ]
+      ],
+      "points_mm": [
+        [
+          33.942,
+          79.871
+        ],
+        [
+          36.505,
+          72.171
+        ]
+      ],
+      "net_pairs_below_target_minus_0.01mm": 0,
+      "closest_below_target_examples": []
+    }
+  },
+  "unclassified_copper": [],
+  "fractured_polygons_normalized": 8
+}

@@ -1,0 +1,317 @@
+{
+  "status": "PLACEMENT REVIEW ONLY; incomplete routing is a release blocker",
+  "board_sha256": "2cdcc1c38fab20e03a4103aecf1f843aea385c9e04281b54400dccc981a02294",
+  "copied_electrical_sources_sha256": {
+    "hardware/v2/main/relay_protection_1.kicad_sch": "de4fcc293bbe317a71c9f446f25f35afca950eaf32c496dd165fe865d88610ea",
+    "hardware/v2/main/local_controls_2.kicad_sch": "350ac04521764e209001408856f67a7541b027658c850f6359b79a62da8f9fc4",
+    "hardware/v2/main/probes_4.kicad_sch": "5568a54379dd0ecb48e374113b13f426012d8a4b9906dc6acbc963db816f1547",
+    "hardware/v2/main/usb_service.kicad_sch": "e6e3d85e5f35027f70530e9e85a8fdefd75f41fafb8e78f93155124796b38a08",
+    "hardware/v2/main/bom.csv": "012c12ecb256608099615df0f0d815ec0074eeb5ca3934441dc9ba66393d5e99",
+    "hardware/v2/main/meter_isolation.kicad_sch": "929c830159b111851d9f1fbd12e6886d471ea124ee9e18c941077e7aae3c9e79",
+    "hardware/v2/main/probes_2.kicad_sch": "5569c3a27e24e6f83b76892fe1790f7cac2531c601028c8ddf56597ce558a3a7",
+    "hardware/v2/main/power_flags.kicad_sch": "4ae5d5df0e517f93746d58260e4f25d0cf27f177afea8e8c0f2ebf0abc216448",
+    "hardware/v2/main/pump-direct.kicad_dru": "3d48773c7d6f783c929a94cd7cd5dce3f43d4c14635f0f364a3e85b2154a59fa",
+    "hardware/v2/main/power.kicad_sch": "2f85df7fa2f16ccc7eb72f09b8c1049d4f82dfb493b29d8dccfcb82317bde349",
+    "hardware/v2/main/probes_3.kicad_sch": "d4fcb88468fdf23359d305e4cf74a4d84594cf36fe139b0ee035603c6046248b",
+    "hardware/v2/main/pump-direct.kicad_sch": "2dd2ff6b1e67033bb029c05c2f78a07d99980f837ed5ca8c58f1b7cbdd74915e",
+    "hardware/v2/main/meter_inputs.kicad_sch": "dbdad303a14ac39a50b9621b63da832390f7f53c2a4d438ce46cf40c9335cc04",
+    "hardware/v2/main/service_inhibit.kicad_sch": "31c1505a495d83135471d87db1772c3d658ca3327d1b8584c143288e20105864",
+    "hardware/v2/main/mechanical.kicad_sch": "2cf11d493e98bae2417a5a99c764ab65038d11d77784b3ee223172c94ddc077f",
+    "hardware/v2/main/local_controls_1.kicad_sch": "260b5f8d018f19ef62a3b7f108ad6e8730416971420f40c063ad4c7a5134d8e6",
+    "hardware/v2/main/meter_ic.kicad_sch": "0f56188068264f19b7cfeb5a1b61e00cee24689ba021681bb3c9036560177ca9",
+    "hardware/v2/main/relay_protection_2.kicad_sch": "98a7491868dcaea71c7ed2f78a3bbab8758f2e1aef064ed62b23306a603fe721",
+    "hardware/v2/main/controls_conditioning.kicad_sch": "e0e3eda39318e5749a1406108aaf3cb600da021e178db457cd542d8388ac987a",
+    "hardware/v2/main/pump-direct.kicad_pro": "63eadb22ee43b5bd4c76f0d96e0289667979d14ac087829d6cfbd70f1fedbbc6",
+    "hardware/v2/main/mcu.kicad_sch": "19948753d562c785d357aee8e450548af4e6b2f6667a5a59533376c330c1aaa1",
+    "hardware/v2/main/probes_1.kicad_sch": "2a8af0ed0ea02c6981bd3d9f0d3cfe4a8306b27cd56b1da2a59a6e2ebaf86232",
+    "hardware/v2/panel/pump-panel-rev-f.kicad_pro": "7b9aa7bc1d78397724543f6b95612154c480eaedb2eb4d2772ec8b566e62b54b",
+    "hardware/v2/panel/bom.csv": "ce64b1e3eeddf2a1d957c74091c1194dab6e57682e473b2de4df6ea0810088d7",
+    "hardware/v2/panel/pump-panel-rev-f.kicad_sch": "c70aed4a88f886ed6437cf13e6de99c2a7e6e5bd579abd798cf3047b34715e5a",
+    "hardware/v2/panel/panel-controls.kicad_sch": "0c5759641abb89403ccc8971412f5bd163ebb744e50c1a8bff368307526180c4",
+    "hardware/v2/panel/panel-display.kicad_sch": "775dd1f5263bb7a28797ed8326133f3fa556c8612fe005ad0a165ae14a053c26",
+    "hardware/v2/panel/panel-mechanical.kicad_sch": "ed22ea4081b38677bfa7cf053a9c5a5e34876c3524df2a11d693b72fd59638a3",
+    "hardware/v2/panel/panel-key.kicad_sch": "164a5e184ee4e20dce6be01d173d87d0bafc05f7f3ae896d893d618c31bf5032",
+    "hardware/v2/panel/pump-panel-rev-f.kicad_dru": "221177c8e3c714c06e929063386ccdfe17b9fc024e3fcbf13aed4b1d79d89802"
+  },
+  "ERC_violations": 0,
+  "placement_DRC_violations": 0,
+  "schematic_parity_issues": 0,
+  "unconnected_items": 499,
+  "field_unconnected_items": 0,
+  "field_routes_on_both_outer_layers": {
+    "CTRL_A_NC": [
+      "B.Cu",
+      "F.Cu"
+    ],
+    "CTRL_A_COM": [
+      "B.Cu",
+      "F.Cu"
+    ],
+    "CTRL_A_NO": [
+      "B.Cu",
+      "F.Cu"
+    ],
+    "CTRL_B_NO": [
+      "B.Cu",
+      "F.Cu"
+    ],
+    "CTRL_B_COM": [
+      "B.Cu",
+      "F.Cu"
+    ],
+    "CTRL_B_NC": [
+      "B.Cu",
+      "F.Cu"
+    ]
+  },
+  "field_route_width_mm": 2.8,
+  "pin1_markers": {
+    "U21": {
+      "pad1_net": "MUX_A0",
+      "side": "F.Cu"
+    },
+    "Q51": {
+      "pad1_net": "K1_PBASE",
+      "side": "F.Cu"
+    },
+    "U41": {
+      "pad1_net": "GND",
+      "side": "F.Cu"
+    },
+    "Q31": {
+      "pad1_net": "K2_GATE",
+      "side": "F.Cu"
+    },
+    "D42": {
+      "pad1_net": "USB_PROT_DP",
+      "side": "F.Cu"
+    },
+    "U22": {
+      "pad1_net": "GND",
+      "side": "F.Cu"
+    },
+    "Q50": {
+      "pad1_net": "K1_PGATE",
+      "side": "F.Cu"
+    },
+    "U3": {
+      "pad1_net": "GND",
+      "side": "F.Cu"
+    },
+    "Q40": {
+      "pad1_net": "USB_PRESENT",
+      "side": "F.Cu"
+    },
+    "U1": {
+      "pad1_net": "L_PROTECTED",
+      "side": "F.Cu"
+    },
+    "U33": {
+      "pad1_net": "START_FILTER",
+      "side": "F.Cu"
+    },
+    "U2": {
+      "pad1_net": "GND",
+      "side": "F.Cu"
+    },
+    "U40": {
+      "pad1_net": "+5V",
+      "side": "F.Cu"
+    },
+    "Q30": {
+      "pad1_net": "K1_GATE",
+      "side": "F.Cu"
+    },
+    "U36": {
+      "pad1_net": "unconnected-(U36-NC-Pad1)",
+      "side": "B.Cu"
+    },
+    "D119": {
+      "pad1_net": "GND",
+      "side": "B.Cu"
+    },
+    "U10": {
+      "pad1_net": "unconnected-(U10-ZX-Pad1)",
+      "side": "B.Cu"
+    },
+    "U37": {
+      "pad1_net": "STOP_SENSE_RAW",
+      "side": "B.Cu"
+    },
+    "U42": {
+      "pad1_net": "+5V_CMD",
+      "side": "B.Cu"
+    },
+    "D111": {
+      "pad1_net": "GND",
+      "side": "B.Cu"
+    },
+    "U31": {
+      "pad1_net": "ARM_CMD",
+      "side": "B.Cu"
+    },
+    "U11": {
+      "pad1_net": "+3V3",
+      "side": "B.Cu"
+    },
+    "U30": {
+      "pad1_net": "SAFE_CLEAR_N",
+      "side": "B.Cu"
+    },
+    "D103": {
+      "pad1_net": "GND",
+      "side": "B.Cu"
+    },
+    "D117": {
+      "pad1_net": "GND",
+      "side": "B.Cu"
+    },
+    "D10": {
+      "pad1_net": "M_CT_HI",
+      "side": "B.Cu"
+    },
+    "U20": {
+      "pad1_net": "PROBE_BIAS_RAW",
+      "side": "B.Cu"
+    },
+    "D115": {
+      "pad1_net": "GND",
+      "side": "B.Cu"
+    },
+    "D102": {
+      "pad1_net": "GND",
+      "side": "B.Cu"
+    },
+    "U34": {
+      "pad1_net": "ARM_Q",
+      "side": "B.Cu"
+    },
+    "U32": {
+      "pad1_net": "SAFE_CLEAR_N",
+      "side": "B.Cu"
+    },
+    "U35": {
+      "pad1_net": "unconnected-(U35-NC-Pad1)",
+      "side": "B.Cu"
+    },
+    "D113": {
+      "pad1_net": "GND",
+      "side": "B.Cu"
+    }
+  },
+  "cathode_bars": {
+    "D30": [
+      [
+        53.843,
+        33.53
+      ]
+    ],
+    "D31": [
+      [
+        45.927,
+        25.003
+      ]
+    ],
+    "D32": [
+      [
+        55.088,
+        20.485
+      ]
+    ],
+    "D35": [
+      [
+        54.233,
+        47.106
+      ]
+    ],
+    "D40": [
+      [
+        47.81,
+        25.822
+      ]
+    ],
+    "D41": [
+      [
+        59.403,
+        33.328
+      ]
+    ],
+    "D43": [
+      [
+        62.898,
+        34.232
+      ]
+    ],
+    "D44": [
+      [
+        71.082,
+        29.771
+      ]
+    ],
+    "D60": [
+      [
+        71.545,
+        66.588
+      ]
+    ],
+    "D61": [
+      [
+        68.551,
+        68.214
+      ]
+    ]
+  },
+  "capacitor_positive_mark_retained": true,
+  "thermal_or_switching_qualification": false,
+  "starter_fit_verified": false,
+  "manufacturing_release": false,
+  "views": {
+    "main-raw.glb": "58767a6d7e8ae07ae39317a68a510d5bf25a260d7d02e85f615a380ffca5fba2",
+    "main-iso.png": "70850964ed0c6c742bf7a8f6c62ff555f25134405f2beafcdcbac95674885a1e",
+    "fit-check-actual-size.pdf": "eae690f415d797e2c079fe26b2240124aa0d9154d3a8777dcbc5b7e68035fdff",
+    "door-panel-display-iso.png": "46d6df0797b20b616b695da060fa45c8487f2ca7dcfb4298c91a7ec02c118314",
+    "main-pcb.svg": "e3171ff38220e10da0561b332fdb91273446733952db2d02b0c42f87aadb9d61",
+    "main-pcb.png": "92e2f3bbdbe154a3fcde9b2d6ac4eca29af60cd678f2834896511a0f11ce4acb",
+    "main-top.png": "7fcf39370155d4ebf0a7fbe026aad026f6e8d0685edf30c49c46a1341674d6ab",
+    "door-panel-with-display.glb": "38ed53b2daefdce68cdcd1c9d195a74cb506451ae51e34e48aabc0e04a04b415",
+    "door-panel-iso.png": "02dde4405bde0cfae18ca9ece059c258519a28decc26157ad15b8c3f24eeb4cb",
+    "panel-raw.glb": "461294ce02604c4f5d6842cf3259e013dd89f421e85a8164fcb5e3c4e4d38b3f",
+    "door-panel-pcb.svg": "55ccf344410c4e47e8789484c7f774568dcf2644af39a7c21f7c65825c3f8012",
+    "main.glb": "75fd5077d12d3629edb60ac0f15414b64440ae1ddd7630a20df109b3d6991a3a",
+    "v2-3d-overview.png": "e3e621ae2bd2aa24f7d334510b0df852fecd8f54b8b1c6c142e82c1f59e03822",
+    "main-pcb-raw.png": "07323156c0a775b9fb95802ab5bf419752fe910e1dc5e9c318d116aa6a85f267"
+  },
+  "main_model_bounds_mm": [
+    [
+      0.0,
+      -4.085,
+      0.0
+    ],
+    [
+      75.005,
+      23.595,
+      107.0
+    ]
+  ],
+  "main_enclosure_depth_budget_mm": {
+    "floor": 3,
+    "underside_support": 6.5,
+    "highest_point_above_pcb_underside": 23.595,
+    "lid_inside": 36.1,
+    "lid_thickness": 2.5,
+    "overall_target": 38.6,
+    "top_gap_nominal": 3.005,
+    "bottom_gap_nominal": 2.415,
+    "enclosure_cad_or_cabinet_fit_approved": false
+  },
+  "browser_review": {
+    "url": "http://127.0.0.1:8766/index.html",
+    "verified": [
+      "Main-board 3D loaded and visible",
+      "PCB view displayed",
+      "Current door panel plus OLED model loaded and visible",
+      "Main 3D and PCB image left open in Chrome"
+    ],
+    "served_on_loopback_only": true
+  }
+}

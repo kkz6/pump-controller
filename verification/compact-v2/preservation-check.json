@@ -1,0 +1,161 @@
+{
+  "status": "PLACEMENT REVIEW; logic/power/meter/probe routing incomplete",
+  "board_mm": [
+    75.0,
+    107.0
+  ],
+  "area_reduction_percent": 32.28,
+  "same_components_and_pad_nets": true,
+  "component_count": 242,
+  "same_mounting_sides": true,
+  "same_six_layer_stackup": true,
+  "same_design_rules": true,
+  "field_tracks": [
+    {
+      "net": "CTRL_A_NC",
+      "layer": "F.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_A_NC",
+      "layer": "F.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_A_NC",
+      "layer": "B.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_A_NC",
+      "layer": "B.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_A_COM",
+      "layer": "F.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_A_COM",
+      "layer": "F.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_A_COM",
+      "layer": "B.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_A_COM",
+      "layer": "B.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_A_NO",
+      "layer": "F.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_A_NO",
+      "layer": "F.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_A_NO",
+      "layer": "B.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_A_NO",
+      "layer": "B.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_B_NO",
+      "layer": "F.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_B_NO",
+      "layer": "F.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_B_NO",
+      "layer": "B.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_B_NO",
+      "layer": "B.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_B_COM",
+      "layer": "F.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_B_COM",
+      "layer": "F.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_B_COM",
+      "layer": "B.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_B_COM",
+      "layer": "B.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_B_NC",
+      "layer": "F.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_B_NC",
+      "layer": "F.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_B_NC",
+      "layer": "B.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    },
+    {
+      "net": "CTRL_B_NC",
+      "layer": "B.Cu",
+      "width_mm": 2.8,
+      "type": "PCB_TRACK"
+    }
+  ],
+  "r4_sha256": "aa42bb44df6f596b3816f96efeb5fa558c9cb4cb15f2258c126ab0f74a67228f",
+  "v2_sha256": "2cdcc1c38fab20e03a4103aecf1f843aea385c9e04281b54400dccc981a02294"
+}
